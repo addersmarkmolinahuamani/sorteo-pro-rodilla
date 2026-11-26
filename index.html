@@ -113,22 +113,22 @@
   <!-- ===================================================================== -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16">
+      <div class="flex items-center justify-between gap-2 h-16">
         <!-- Logo / Marca -->
-        <a href="#inicio" class="flex items-center gap-2.5 group">
-          <div class="w-9 h-9 rounded-xl bg-navy flex items-center justify-center text-white shadow-sm group-hover:bg-turquoise transition-colors">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+        <a href="#inicio" class="flex items-center gap-2 min-w-0 group">
+          <div class="w-8 h-8 sm:w-9 sm:h-9 shrink-0 rounded-xl bg-navy flex items-center justify-center text-white shadow-sm group-hover:bg-turquoise transition-colors">
+            <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
             </svg>
           </div>
-          <div class="leading-tight">
-            <span class="font-heading font-extrabold text-navy text-base sm:text-lg tracking-tight block">Sorteo Pro-Salud</span>
-            <span class="text-[11px] font-medium text-turquoise tracking-wide uppercase block">Pro-Operación de Rodilla</span>
+          <div class="leading-tight min-w-0">
+            <span class="font-heading font-extrabold text-navy text-sm sm:text-lg tracking-tight block truncate">Sorteo Pro-Salud</span>
+            <span class="text-[10px] sm:text-[11px] font-medium text-turquoise tracking-wide uppercase block truncate">Pro-Operación de Rodilla</span>
           </div>
         </a>
 
         <!-- Enlaces de navegación (Escritorio) -->
-        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 shrink-0">
           <a href="#premios" class="hover:text-navy transition-colors">Premios</a>
           <a href="#tickets" class="hover:text-navy transition-colors">Elegir Ticket</a>
           <a href="#como-participar" class="hover:text-navy transition-colors">Cómo Participar</a>
@@ -137,21 +137,21 @@
         </nav>
 
         <!-- Botones CTA y Menú Móvil -->
-        <div class="flex items-center gap-2">
-          <button type="button" onclick="shareRaffle()" aria-label="Compartir sorteo" title="Compartir sorteo" class="inline-flex items-center justify-center p-2.5 rounded-xl bg-ice hover:bg-turquoise-light text-navy hover:text-turquoise transition-colors">
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button type="button" onclick="shareRaffle()" aria-label="Compartir sorteo" title="Compartir sorteo" class="inline-flex items-center justify-center p-2 sm:p-2.5 rounded-xl bg-ice hover:bg-turquoise-light text-navy hover:text-turquoise transition-colors">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z" />
             </svg>
           </button>
 
-          <a href="#tickets" class="inline-flex items-center gap-1.5 bg-navy hover:bg-navy-light text-white font-heading font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm transition-all active:scale-95">
-            <svg class="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+          <a href="#tickets" class="inline-flex items-center gap-1.5 bg-navy hover:bg-navy-light text-white font-heading font-bold text-xs sm:text-sm px-3 py-2 sm:px-4 sm:py-2.5 rounded-xl shadow-sm transition-all active:scale-95 whitespace-nowrap">
+            <svg class="w-4 h-4 text-gold shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
               <path d="M2 6a2 2 0 012-2h12a2 2 0 012 2v2a2 2 0 100 4v2a2 2 0 01-2 2H4a2 2 0 01-2-2v-2a2 2 0 100-4V6z" />
             </svg>
             <span>Comprar Ticket</span>
           </a>
 
-          <button id="mobileMenuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden p-2 rounded-xl text-slate-600 hover:bg-ice hover:text-navy transition-colors">
+          <button id="mobileMenuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden p-1.5 rounded-xl text-slate-600 hover:bg-ice hover:text-navy transition-colors">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
@@ -487,7 +487,7 @@
                 </svg>
               </button>
 
-              <div id="blockTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar scroll-smooth min-w-0 flex-1 py-0.5" role="tablist" aria-label="Bloques de tickets">
+              <div id="blockTabs" class="relative flex items-center gap-1.5 overflow-x-auto no-scrollbar scroll-smooth min-w-0 flex-1 py-0.5" role="tablist" aria-label="Bloques de tickets">
                 <!-- Generado dinámicamente por JS -->
               </div>
 
@@ -1187,10 +1187,12 @@
       return count;
     }
 
-    function renderBlockTabs() {
+    function renderBlockTabs(scrollActiveIntoBar = false) {
       const container = document.getElementById('blockTabs');
+      const prevScrollLeft = container.scrollLeft;
       container.innerHTML = '';
       const totalBlocks = Math.ceil(state.totalTickets / 100);
+      let activeBtn = null;
 
       for (let i = 0; i < totalBlocks; i++) {
         const start = i * 100 + 1;
@@ -1209,7 +1211,7 @@
           document.getElementById('clearSearchBtn').classList.add('hidden');
           document.getElementById('searchStatusBanner').classList.add('hidden');
           state.currentBlock = i;
-          renderBlockTabs();
+          renderBlockTabs(true);
           renderTicketGrid();
         };
         btn.className = isActive
@@ -1230,13 +1232,14 @@
         }
 
         container.appendChild(btn);
+        if (isActive) activeBtn = btn;
+      }
 
-        if (isActive) {
-          requestAnimationFrame(() => {
-            btn.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
-            updateBlockScrollButtons();
-          });
-        }
+      // Mantener la posición horizontal sin mover jamás el scroll vertical de la página
+      container.scrollLeft = prevScrollLeft;
+      if (scrollActiveIntoBar && activeBtn) {
+        const targetLeft = activeBtn.offsetLeft - (container.clientWidth - activeBtn.offsetWidth) / 2;
+        container.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
       }
 
       requestAnimationFrame(updateBlockScrollButtons);
@@ -1305,7 +1308,7 @@
       }
 
       saveSelection();
-      renderBlockTabs();
+      renderBlockTabs(true);
       renderTicketGrid();
       updateCartUI();
 
@@ -1457,7 +1460,7 @@
       }
 
       saveSelection();
-      renderBlockTabs();
+      renderBlockTabs(true);
       renderTicketGrid();
       updateCartUI();
     }
@@ -1465,7 +1468,7 @@
     function clearSelection() {
       state.selectedTickets.clear();
       saveSelection();
-      renderBlockTabs();
+      renderBlockTabs(true);
       renderTicketGrid();
       updateCartUI();
     }
