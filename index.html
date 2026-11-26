@@ -251,40 +251,6 @@
           </div>
         </div>
 
-        <!-- Barra de Progreso de Recaudación -->
-        <div class="mt-8 max-w-3xl mx-auto bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-card text-left">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2.5">
-            <div class="flex items-center gap-2">
-              <span class="font-heading font-bold text-navy text-sm sm:text-base">Avance de la Meta Solidaria</span>
-              <span id="syncStatusBadge" class="hidden inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-turquoise-light text-turquoise-dark">
-                <span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>
-                <span>En vivo</span>
-              </span>
-            </div>
-            <div class="text-sm sm:text-base font-heading font-extrabold text-turquoise">
-              <span id="progressPercent">0%</span> completado
-            </div>
-          </div>
-
-          <!-- Track de barra -->
-          <div class="w-full h-4 bg-ice rounded-full overflow-hidden border border-slate-200/80" role="progressbar" aria-label="Avance de la meta solidaria" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBarTrack">
-            <div id="progressBarFill" class="h-full bg-gradient-to-r from-navy via-turquoise to-turquoise rounded-full transition-all duration-700" style="width: 0%;"></div>
-          </div>
-
-          <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-slate-600">
-            <div>
-              <strong id="progressSoldText" class="text-navy font-bold">0 tickets vendidos</strong>
-              <span class="mx-1 text-slate-300">|</span>
-              <strong id="progressAmountText" class="text-turquoise font-bold">S/ 0 recaudados</strong>
-              <span class="mx-1 text-slate-300">|</span>
-              <span id="progressAvailableText" class="text-slate-500 font-medium">750 disponibles</span>
-            </div>
-            <div>
-              Meta: <strong id="progressGoalText" class="text-navy">S/ 15,000</strong> (<span id="progressTotalTickets">750</span> tickets)
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
@@ -465,7 +431,8 @@
               <span class="inline-flex items-center gap-1.5">
                 <span class="w-3.5 h-3.5 rounded bg-slate-200 border border-slate-300"></span> Vendido
               </span>
-              <button id="refreshSheetBtn" type="button" onclick="syncFromGoogleSheet(true)" class="hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-navy hover:border-turquoise hover:text-turquoise font-bold transition-colors" title="Actualizar disponibilidad desde Google Sheets">
+              <button id="refreshSheetBtn" type="button" onclick="syncFromGoogleSheet(true)" class="hidden inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-navy hover:border-turquoise hover:text-turquoise font-bold transition-colors" title="Actualizar disponibilidad en vivo">
+                <span id="syncStatusDot" class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>
                 <svg id="refreshSheetIcon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
                 </svg>
@@ -561,48 +528,24 @@
     <!-- 6. TRANSPARENCIA DE LA CAUSA ("¿POR QUÉ ESTE SORTEO?")                -->
     <!-- ===================================================================== -->
     <section id="transparencia" class="py-14 sm:py-20 bg-white">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-10">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-8">
           <span class="text-xs font-heading font-bold uppercase tracking-widest text-turquoise">Claridad total con quienes apoyan</span>
           <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy mt-1">¿Por qué este sorteo?</h2>
           <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
-            Tras un accidente de rodilla sufrido el 15 de agosto de 2026, necesito una artroscopia para reparar una <strong>rotura de menisco en asa de cubo</strong> y una <strong>lesión de cartílago (4×4 mm)</strong>. Aunque mi seguro cubre gran parte de la cirugía, el alto costo de los implantes médicos genera un saldo pendiente que buscamos cubrir juntos.
+            Tras un accidente de rodilla sufrido el 15 de agosto de 2026, necesito una artroscopia para reparar una <strong>rotura de menisco en asa de cubo</strong> y una <strong>lesión de cartílago (4×4 mm)</strong>. Aunque mi seguro cubre gran parte de la cirugía, el costo de los implantes médicos y gastos asociados genera un saldo pendiente que buscamos cubrir con este sorteo solidario.
           </p>
         </div>
 
-        <!-- 3 Tarjetas de Transparencia Financiera -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <!-- Stat 1 -->
-          <div class="bg-ice rounded-2xl p-6 border border-slate-200/90 text-center">
-            <p class="text-xs font-heading font-bold uppercase tracking-wider text-slate-500">Presupuesto Referencial</p>
-            <p class="font-heading font-black text-3xl sm:text-4xl text-navy mt-2">S/ 40,942</p>
-            <p class="text-xs text-slate-600 mt-2">Cirugía de menisco + implantes + parche de cartílago (Clínica Ricardo Palma)</p>
-          </div>
-
-          <!-- Stat 2 -->
-          <div class="bg-turquoise-light/60 rounded-2xl p-6 border border-turquoise/30 text-center">
-            <p class="text-xs font-heading font-bold uppercase tracking-wider text-turquoise-dark">Cobertura Seguro Pacífico</p>
-            <p class="font-heading font-black text-3xl sm:text-4xl text-turquoise mt-2">S/ 29,683</p>
-            <p class="text-xs text-slate-700 mt-2 font-medium">Equivalente al <strong>72.5%</strong> ya aprobado mediante Carta de Garantía</p>
-          </div>
-
-          <!-- Stat 3 -->
-          <div class="bg-gold-light/70 rounded-2xl p-6 border border-gold/40 text-center">
-            <p class="text-xs font-heading font-bold uppercase tracking-wider text-gold-dark">Meta a Recaudar (Saldo)</p>
-            <p class="font-heading font-black text-3xl sm:text-4xl text-navy mt-2">~S/ 15,000</p>
-            <p class="text-xs text-slate-700 mt-2 font-medium">Diferencia de insumos médicos y gastos de operación de rodilla</p>
-          </div>
-        </div>
-
         <!-- Nota de confianza -->
-        <div class="mt-7 bg-navy text-white rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+        <div class="bg-navy text-white rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left shadow-soft">
           <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 text-gold">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
             </svg>
           </div>
           <p class="text-sm text-slate-100 leading-relaxed">
-            <strong class="text-gold">Compromiso de transparencia:</strong> El 100% de lo recaudado en este sorteo se destina directamente a amortizar el saldo de la operación de rodilla. Todos los tickets confirmados se publicarán antes del sorteo en vivo.
+            <strong class="text-gold">Compromiso de transparencia:</strong> El 100% de lo recaudado en este sorteo se destina directamente a amortizar el saldo de la operación de rodilla y la recuperación. Todos los tickets confirmados se publicarán antes del sorteo en vivo.
           </p>
         </div>
       </div>
@@ -853,7 +796,7 @@
       organizerName: 'Adders Mark Molina Huamani',
       yapePhone: '927000936',                         // 9 dígitos (Perú) sin espacios
       whatsappPhone: '51927000936',                   // Código de país 51 + 9 dígitos
-      goalAmount: 15000,                              // Meta total en Soles
+      totalTickets: 750,                              // Total de números en el tablero (001 a 750)
       ticketPrice: 20,                                // Precio unitario: S/ 20
       promoBundleQty: 3,                              // Promoción: 3 tickets
       promoBundlePrice: 50,                           // por S/ 50 (ahorro de S/ 10 c/pack)
@@ -871,13 +814,12 @@
 
     const state = {
       ticketPrice: RAFFLE_CONFIG.ticketPrice,
-      totalTickets: Math.ceil(RAFFLE_CONFIG.goalAmount / RAFFLE_CONFIG.ticketPrice),
+      totalTickets: RAFFLE_CONFIG.totalTickets,
       currentBlock: 0,
       filter: 'all',
       searchQuery: '',
       selectedTickets: new Set(),
-      soldTickets: new Set(),
-      sheetRaisedOverride: null
+      soldTickets: new Set()
     };
 
     /**
@@ -1036,7 +978,6 @@
 
       const refreshBtn = document.getElementById('refreshSheetBtn');
       const refreshIcon = document.getElementById('refreshSheetIcon');
-      const syncBadge = document.getElementById('syncStatusBadge');
 
       refreshBtn.classList.remove('hidden');
       if (refreshIcon) refreshIcon.classList.add('animate-spin');
@@ -1047,14 +988,13 @@
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
         const csvText = await res.text();
-        const { sold, raisedOverride } = parseSoldFromSheet(csvText);
+        const { sold } = parseSoldFromSheet(csvText);
 
         // Combinar vendidos del Sheet con respaldo manual
         const combined = loadManualSoldTickets();
         sold.forEach((n) => combined.add(n));
 
         state.soldTickets = combined;
-        state.sheetRaisedOverride = raisedOverride;
 
         // Quitar de la selección actual cualquier ticket que acaba de venderse
         let removedAny = false;
@@ -1066,8 +1006,6 @@
         });
         if (removedAny) saveSelection();
 
-        syncBadge.classList.remove('hidden');
-        updateProgressBar();
         renderBlockTabs();
         renderTicketGrid();
         updateCartUI();
@@ -1152,27 +1090,6 @@
       } catch (err) {
         console.error('Error actualizando contador:', err);
       }
-    }
-
-    // =========================================================================
-    // BARRA DE PROGRESO DE RECAUDACIÓN
-    // =========================================================================
-    function updateProgressBar() {
-      const soldCount = state.soldTickets.size;
-      const availableCount = Math.max(0, state.totalTickets - soldCount);
-      const raised = state.sheetRaisedOverride !== null
-        ? state.sheetRaisedOverride
-        : soldCount * state.ticketPrice;
-      const percent = Math.min(100, Math.round((raised / RAFFLE_CONFIG.goalAmount) * 100));
-
-      document.getElementById('progressPercent').textContent = `${percent}%`;
-      document.getElementById('progressBarFill').style.width = `${percent}%`;
-      document.getElementById('progressBarTrack').setAttribute('aria-valuenow', String(percent));
-      document.getElementById('progressSoldText').textContent = `${soldCount} ${soldCount === 1 ? 'ticket vendido' : 'tickets vendidos'}`;
-      document.getElementById('progressAmountText').textContent = `S/ ${raised.toLocaleString('es-PE')} recaudados`;
-      document.getElementById('progressAvailableText').textContent = `${availableCount} disponibles`;
-      document.getElementById('progressGoalText').textContent = `S/ ${RAFFLE_CONFIG.goalAmount.toLocaleString('es-PE')}`;
-      document.getElementById('progressTotalTickets').textContent = state.totalTickets;
     }
 
     // =========================================================================
@@ -1684,7 +1601,6 @@
 
       state.soldTickets = loadManualSoldTickets();
       restoreSelection();
-      updateProgressBar();
       renderBlockTabs();
       renderTicketGrid();
       updateCartUI();
