@@ -39,7 +39,7 @@ const RAFFLE_CONFIG = {
   promoBundleQty: 3,
   promoBundlePrice: 50,
   maxTicketsPerOrder: 30,
-  targetDateISO: '2026-12-12T20:00:00-05:00',
+  targetDateISO: '2026-12-26T20:00:00-05:00',
   googleSheetCsvUrl: 'https://docs.google.com/spreadsheets/d/e/TU-ENLACE/pub?output=csv',
   manualSoldTickets: []
 };
