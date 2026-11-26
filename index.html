@@ -254,27 +254,30 @@
         <!-- Barra de Progreso de Recaudación -->
         <div class="mt-8 max-w-3xl mx-auto bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-card text-left">
           <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2.5">
-            <div>
+            <div class="flex items-center gap-2">
               <span class="font-heading font-bold text-navy text-sm sm:text-base">Avance de la Meta Solidaria</span>
-              <span id="demoDataTag" class="ml-1.5 text-xs font-medium text-slate-400">(Datos de ejemplo)</span>
+              <span id="syncStatusBadge" class="hidden inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-turquoise-light text-turquoise-dark">
+                <span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>
+                <span>En vivo</span>
+              </span>
             </div>
             <div class="text-sm sm:text-base font-heading font-extrabold text-turquoise">
-              <span id="progressPercent">28%</span> completado
+              <span id="progressPercent">0%</span> completado
             </div>
           </div>
 
           <!-- Track de barra -->
-          <div class="w-full h-4 bg-ice rounded-full overflow-hidden border border-slate-200/80" role="progressbar" aria-label="Avance de la meta solidaria" aria-valuemin="0" aria-valuemax="100" aria-valuenow="28" id="progressBarTrack">
-            <div id="progressBarFill" class="h-full bg-gradient-to-r from-navy via-turquoise to-turquoise rounded-full transition-all duration-700" style="width: 28%;"></div>
+          <div class="w-full h-4 bg-ice rounded-full overflow-hidden border border-slate-200/80" role="progressbar" aria-label="Avance de la meta solidaria" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBarTrack">
+            <div id="progressBarFill" class="h-full bg-gradient-to-r from-navy via-turquoise to-turquoise rounded-full transition-all duration-700" style="width: 0%;"></div>
           </div>
 
           <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-slate-600">
             <div>
-              <strong id="progressSoldText" class="text-navy font-bold">210 tickets vendidos</strong>
+              <strong id="progressSoldText" class="text-navy font-bold">0 tickets vendidos</strong>
               <span class="mx-1 text-slate-300">|</span>
-              <strong id="progressAmountText" class="text-turquoise font-bold">S/ 4,200 recaudados</strong>
+              <strong id="progressAmountText" class="text-turquoise font-bold">S/ 0 recaudados</strong>
               <span class="mx-1 text-slate-300">|</span>
-              <span id="progressAvailableText" class="text-slate-500 font-medium">540 disponibles</span>
+              <span id="progressAvailableText" class="text-slate-500 font-medium">750 disponibles</span>
             </div>
             <div>
               Meta: <strong id="progressGoalText" class="text-navy">S/ 15,000</strong> (<span id="progressTotalTickets">750</span> tickets)
@@ -451,8 +454,8 @@
               <!-- Generado dinámicamente por JS -->
             </div>
 
-            <!-- Leyenda de estados -->
-            <div class="flex flex-wrap items-center gap-4 text-xs font-medium text-slate-600 shrink-0">
+            <!-- Leyenda de estados + botón actualizar -->
+            <div class="flex flex-wrap items-center gap-3.5 text-xs font-medium text-slate-600 shrink-0">
               <span class="inline-flex items-center gap-1.5">
                 <span class="w-3.5 h-3.5 rounded bg-white border border-slate-300"></span> Disponible
               </span>
@@ -462,6 +465,12 @@
               <span class="inline-flex items-center gap-1.5">
                 <span class="w-3.5 h-3.5 rounded bg-slate-200 border border-slate-300"></span> Vendido
               </span>
+              <button id="refreshSheetBtn" type="button" onclick="syncFromGoogleSheet(true)" class="hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-navy hover:border-turquoise hover:text-turquoise font-bold transition-colors" title="Actualizar disponibilidad desde Google Sheets">
+                <svg id="refreshSheetIcon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                </svg>
+                <span>Actualizar</span>
+              </button>
             </div>
           </div>
 
@@ -848,12 +857,15 @@
       ticketPrice: 20,                                // Precio unitario: S/ 20
       promoBundleQty: 3,                              // Promoción: 3 tickets
       promoBundlePrice: 50,                           // por S/ 50 (ahorro de S/ 10 c/pack)
+      maxTicketsPerOrder: 30,                         // Tope por pedido para evitar mensajes saturados
       targetDateISO: '2026-12-12T20:00:00-05:00',     // Fecha y hora Lima (UTC-5)
       eventDateShort: 'Sábado 12 de Dic. 2026 • 8:00 p. m. (Hora Lima)',
       eventDateFooter: 'Sorteo transmitido en vivo para total transparencia • Sábado 12 de diciembre de 2026, 8:00 p. m.',
-      useDemoSoldTickets: true,                       // Pon false y llena manualSoldTickets cuando inicies ventas reales
-      demoSoldCount: 210,                             // Cantidad simulada en modo demo
-      manualSoldTickets: []                           // Ej.: [1, 5, 14, 22, 105] cuando useDemoSoldTickets = false
+      // Pega aquí el enlace de tu Google Sheet publicado como CSV (o enlace compartido normal):
+      // Ej.: 'https://docs.google.com/spreadsheets/d/e/2PACX-.../pub?output=csv'
+      googleSheetCsvUrl: '',
+      // Opcional: respaldo manual de tickets confirmados (se combinan con el Sheet si hay alguno)
+      manualSoldTickets: []
     };
 
     const STORAGE_KEY = 'sorteo_pro_rodilla_selected_v1';
@@ -865,7 +877,8 @@
       filter: 'all',
       searchQuery: '',
       selectedTickets: new Set(),
-      soldTickets: new Set()
+      soldTickets: new Set(),
+      sheetRaisedOverride: null
     };
 
     /**
@@ -894,24 +907,185 @@
       return phone;
     }
 
-    function generateDemoSoldTickets(totalCount, soldTarget) {
-      const sold = new Set();
-      let seed = 17768037;
-      while (sold.size < soldTarget && sold.size < totalCount) {
-        seed = (seed * 1664525 + 1013904223) % 4294967296;
-        const ticketNum = (seed % totalCount) + 1;
-        sold.add(ticketNum);
+    /**
+     * Convierte un enlace de Google Sheets (normal o publicado) a URL CSV descargable.
+     */
+    function resolveGoogleSheetCsvUrl(rawUrl) {
+      const url = (rawUrl || '').trim();
+      if (!url) return '';
+      if (url.includes('output=csv') || url.includes('tqx=out:csv') || url.includes('format=csv')) {
+        return url;
       }
-      return sold;
+      const idMatch = url.match(/\/spreadsheets\/d\/([a-zA-Z0-9-_]+)/);
+      if (idMatch) {
+        const gidMatch = url.match(/[#&?]gid=(\d+)/);
+        const gidParam = gidMatch ? `&gid=${gidMatch[1]}` : '';
+        return `https://docs.google.com/spreadsheets/d/${idMatch[1]}/gviz/tq?tqx=out:csv${gidParam}`;
+      }
+      return url;
     }
 
-    function loadSoldTickets() {
-      if (RAFFLE_CONFIG.useDemoSoldTickets) {
-        return generateDemoSoldTickets(state.totalTickets, RAFFLE_CONFIG.demoSoldCount);
+    /**
+     * Parser CSV ligero que respeta celdas entre comillas.
+     */
+    function parseCsvRows(csvText) {
+      const rows = [];
+      let row = [];
+      let cell = '';
+      let inQuotes = false;
+
+      for (let i = 0; i < csvText.length; i++) {
+        const ch = csvText[i];
+        const next = csvText[i + 1];
+
+        if (inQuotes) {
+          if (ch === '"' && next === '"') {
+            cell += '"';
+            i++;
+          } else if (ch === '"') {
+            inQuotes = false;
+          } else {
+            cell += ch;
+          }
+        } else {
+          if (ch === '"') {
+            inQuotes = true;
+          } else if (ch === ',') {
+            row.push(cell.trim());
+            cell = '';
+          } else if (ch === '\r' && next === '\n') {
+            row.push(cell.trim());
+            rows.push(row);
+            row = [];
+            cell = '';
+            i++;
+          } else if (ch === '\n' || ch === '\r') {
+            row.push(cell.trim());
+            rows.push(row);
+            row = [];
+            cell = '';
+          } else {
+            cell += ch;
+          }
+        }
       }
+      if (cell.length > 0 || row.length > 0) {
+        row.push(cell.trim());
+        rows.push(row);
+      }
+      return rows;
+    }
+
+    /**
+     * Interpreta las filas del Google Sheet:
+     * Columna A: Ticket(s) (ej. "14", "#014", o "14, 15, 16")
+     * Columna B: Estado (opcional; si dice Disponible/Pendiente/Cancelado/Anulado se ignora)
+     * Columna C: Participante (opcional, solo referencia del organizador)
+     * Columna D: Monto (opcional, suma real recaudada en S/)
+     */
+    function parseSoldFromSheet(csvText) {
+      const rows = parseCsvRows(csvText);
+      const sold = new Set();
+      let raisedSum = 0;
+      let hasExplicitAmounts = false;
+
+      const ignoredStates = new Set(['disponible', 'libre', 'pendiente', 'cancelado', 'anulado', 'rechazado']);
+
+      rows.forEach((cols, idx) => {
+        if (!cols.length) return;
+        const ticketCol = (cols[0] || '').trim();
+        const statusCol = (cols[1] || '').trim().toLowerCase();
+        const amountCol = (cols[3] || '').trim();
+
+        // Saltar fila de encabezado si la primera celda no contiene números
+        if (idx === 0 && !/\d/.test(ticketCol)) return;
+        if (statusCol && ignoredStates.has(statusCol)) return;
+
+        const matches = ticketCol.match(/\d+/g);
+        if (!matches) return;
+
+        let addedAny = false;
+        matches.forEach((m) => {
+          const num = parseInt(m, 10);
+          if (num >= 1 && num <= state.totalTickets) {
+            sold.add(num);
+            addedAny = true;
+          }
+        });
+
+        if (addedAny && amountCol) {
+          const numericAmount = parseFloat(amountCol.replace(/[^0-9.]/g, ''));
+          if (!Number.isNaN(numericAmount) && numericAmount > 0) {
+            raisedSum += numericAmount;
+            hasExplicitAmounts = true;
+          }
+        }
+      });
+
+      return { sold, raisedOverride: hasExplicitAmounts ? raisedSum : null };
+    }
+
+    function loadManualSoldTickets() {
       return new Set(
         RAFFLE_CONFIG.manualSoldTickets.filter((n) => Number.isInteger(n) && n >= 1 && n <= state.totalTickets)
       );
+    }
+
+    async function syncFromGoogleSheet(manualTrigger = false) {
+      const csvUrl = resolveGoogleSheetCsvUrl(RAFFLE_CONFIG.googleSheetCsvUrl);
+      if (!csvUrl) return;
+
+      const refreshBtn = document.getElementById('refreshSheetBtn');
+      const refreshIcon = document.getElementById('refreshSheetIcon');
+      const syncBadge = document.getElementById('syncStatusBadge');
+
+      refreshBtn.classList.remove('hidden');
+      if (refreshIcon) refreshIcon.classList.add('animate-spin');
+
+      try {
+        const separator = csvUrl.includes('?') ? '&' : '?';
+        const res = await fetch(`${csvUrl}${separator}_t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+        const csvText = await res.text();
+        const { sold, raisedOverride } = parseSoldFromSheet(csvText);
+
+        // Combinar vendidos del Sheet con respaldo manual
+        const combined = loadManualSoldTickets();
+        sold.forEach((n) => combined.add(n));
+
+        state.soldTickets = combined;
+        state.sheetRaisedOverride = raisedOverride;
+
+        // Quitar de la selección actual cualquier ticket que acaba de venderse
+        let removedAny = false;
+        state.selectedTickets.forEach((n) => {
+          if (state.soldTickets.has(n)) {
+            state.selectedTickets.delete(n);
+            removedAny = true;
+          }
+        });
+        if (removedAny) saveSelection();
+
+        syncBadge.classList.remove('hidden');
+        updateProgressBar();
+        renderBlockTabs();
+        renderTicketGrid();
+        updateCartUI();
+
+        if (manualTrigger) {
+          showToast(removedAny
+            ? 'Disponibilidad actualizada (se liberó un número recién vendido)'
+            : 'Disponibilidad actualizada en tiempo real');
+        }
+      } catch (err) {
+        console.error('Error sincronizando Google Sheet:', err);
+        if (manualTrigger) {
+          showToast('No se pudo actualizar ahora. Intenta nuevamente.');
+        }
+      } finally {
+        if (refreshIcon) refreshIcon.classList.remove('animate-spin');
+      }
     }
 
     function saveSelection() {
@@ -987,13 +1161,15 @@
     function updateProgressBar() {
       const soldCount = state.soldTickets.size;
       const availableCount = Math.max(0, state.totalTickets - soldCount);
-      const raised = soldCount * state.ticketPrice;
+      const raised = state.sheetRaisedOverride !== null
+        ? state.sheetRaisedOverride
+        : soldCount * state.ticketPrice;
       const percent = Math.min(100, Math.round((raised / RAFFLE_CONFIG.goalAmount) * 100));
 
       document.getElementById('progressPercent').textContent = `${percent}%`;
       document.getElementById('progressBarFill').style.width = `${percent}%`;
       document.getElementById('progressBarTrack').setAttribute('aria-valuenow', String(percent));
-      document.getElementById('progressSoldText').textContent = `${soldCount} tickets vendidos`;
+      document.getElementById('progressSoldText').textContent = `${soldCount} ${soldCount === 1 ? 'ticket vendido' : 'tickets vendidos'}`;
       document.getElementById('progressAmountText').textContent = `S/ ${raised.toLocaleString('es-PE')} recaudados`;
       document.getElementById('progressAvailableText').textContent = `${availableCount} disponibles`;
       document.getElementById('progressGoalText').textContent = `S/ ${RAFFLE_CONFIG.goalAmount.toLocaleString('es-PE')}`;
@@ -1069,6 +1245,12 @@
     }
 
     function pickRandomTickets(qty) {
+      const remainingSlots = RAFFLE_CONFIG.maxTicketsPerOrder - state.selectedTickets.size;
+      if (remainingSlots <= 0) {
+        showToast(`Máximo ${RAFFLE_CONFIG.maxTicketsPerOrder} tickets por pedido`);
+        return;
+      }
+
       const available = [];
       for (let n = 1; n <= state.totalTickets; n++) {
         if (!state.soldTickets.has(n) && !state.selectedTickets.has(n)) {
@@ -1081,7 +1263,7 @@
         return;
       }
 
-      const toPick = Math.min(qty, available.length);
+      const toPick = Math.min(qty, remainingSlots, available.length);
       const picked = [];
       for (let i = 0; i < toPick; i++) {
         const idx = Math.floor(Math.random() * available.length);
@@ -1240,6 +1422,10 @@
       if (state.selectedTickets.has(num)) {
         state.selectedTickets.delete(num);
       } else {
+        if (state.selectedTickets.size >= RAFFLE_CONFIG.maxTicketsPerOrder) {
+          showToast(`Máximo ${RAFFLE_CONFIG.maxTicketsPerOrder} tickets por pedido (puedes hacer varios pedidos)`);
+          return;
+        }
         state.selectedTickets.add(num);
       }
 
@@ -1497,16 +1683,15 @@
       document.getElementById('eventDateBadge').textContent = RAFFLE_CONFIG.eventDateShort;
       document.getElementById('footerEventDate').textContent = RAFFLE_CONFIG.eventDateFooter;
 
-      if (!RAFFLE_CONFIG.useDemoSoldTickets) {
-        document.getElementById('demoDataTag').classList.add('hidden');
-      }
-
-      state.soldTickets = loadSoldTickets();
+      state.soldTickets = loadManualSoldTickets();
       restoreSelection();
       updateProgressBar();
       renderBlockTabs();
       renderTicketGrid();
       updateCartUI();
+
+      // Sincronizar en tiempo real si hay un Google Sheet configurado
+      syncFromGoogleSheet(false);
 
       updateCountdown();
       setInterval(updateCountdown, 1000);
