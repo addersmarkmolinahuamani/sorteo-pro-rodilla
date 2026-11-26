@@ -18,9 +18,9 @@ Abre [index.html](index.html) y edita el objeto `RAFFLE_CONFIG` al inicio de la 
 
 ```js
 const RAFFLE_CONFIG = {
-  organizerName: 'Adders Molina',
-  yapePhone: '999000000',                     // Tu número real de Yape/Plin (9 dígitos)
-  whatsappPhone: '51999000000',               // 51 + tu número de WhatsApp
+  organizerName: 'Adders Mark Molina Huamani',
+  yapePhone: '927000936',                     // Número de Yape/Plin (9 dígitos)
+  whatsappPhone: '51927000936',               // 51 + número de WhatsApp
   goalAmount: 15000,                          // Meta en soles
   ticketPrice: 20,                            // Precio por ticket: S/ 20
   promoBundleQty: 3,                          // Promo: 3 tickets
