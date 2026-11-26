@@ -414,10 +414,36 @@
             </div>
           </div>
 
-          <!-- Selector de bloques (001-100, 101-200, etc.) + Leyenda -->
-          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 py-4">
-            <div id="blockTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Bloques de tickets">
-              <!-- Generado dinámicamente por JS -->
+          <!-- Selector de bloques (001-100 ... 901-1000) con botones izq/der + Leyenda -->
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 py-4">
+            <div class="flex items-center gap-1.5 min-w-0 flex-1">
+              <button
+                id="blockScrollLeftBtn"
+                type="button"
+                onclick="scrollBlockTabs(-1)"
+                aria-label="Ver bloques anteriores"
+                class="shrink-0 w-8 h-8 rounded-xl bg-white border border-slate-200 text-navy hover:border-turquoise hover:text-turquoise disabled:opacity-35 disabled:cursor-not-allowed flex items-center justify-center shadow-xs transition-all active:scale-95"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+                </svg>
+              </button>
+
+              <div id="blockTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar scroll-smooth min-w-0 flex-1 py-0.5" role="tablist" aria-label="Bloques de tickets">
+                <!-- Generado dinámicamente por JS -->
+              </div>
+
+              <button
+                id="blockScrollRightBtn"
+                type="button"
+                onclick="scrollBlockTabs(1)"
+                aria-label="Ver bloques siguientes"
+                class="shrink-0 w-8 h-8 rounded-xl bg-white border border-slate-200 text-navy hover:border-turquoise hover:text-turquoise disabled:opacity-35 disabled:cursor-not-allowed flex items-center justify-center shadow-xs transition-all active:scale-95"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                </svg>
+              </button>
             </div>
 
             <!-- Leyenda de estados + botón actualizar -->
@@ -796,7 +822,7 @@
       organizerName: 'Adders Mark Molina Huamani',
       yapePhone: '927000936',                         // 9 dígitos (Perú) sin espacios
       whatsappPhone: '51927000936',                   // Código de país 51 + 9 dígitos
-      totalTickets: 750,                              // Total de números en el tablero (001 a 750)
+      totalTickets: 1000,                             // Total de números en el tablero (001 a 1000)
       ticketPrice: 20,                                // Precio unitario: S/ 20
       promoBundleQty: 3,                              // Promoción: 3 tickets
       promoBundlePrice: 50,                           // por S/ 50 (ahorro de S/ 10 c/pack)
@@ -1146,7 +1172,34 @@
         }
 
         container.appendChild(btn);
+
+        if (isActive) {
+          requestAnimationFrame(() => {
+            btn.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+            updateBlockScrollButtons();
+          });
+        }
       }
+
+      requestAnimationFrame(updateBlockScrollButtons);
+    }
+
+    function scrollBlockTabs(direction) {
+      const container = document.getElementById('blockTabs');
+      if (!container) return;
+      const step = Math.max(180, Math.round(container.clientWidth * 0.65));
+      container.scrollBy({ left: direction * step, behavior: 'smooth' });
+    }
+
+    function updateBlockScrollButtons() {
+      const container = document.getElementById('blockTabs');
+      const leftBtn = document.getElementById('blockScrollLeftBtn');
+      const rightBtn = document.getElementById('blockScrollRightBtn');
+      if (!container || !leftBtn || !rightBtn) return;
+
+      const maxScroll = Math.max(0, container.scrollWidth - container.clientWidth);
+      leftBtn.disabled = container.scrollLeft <= 2;
+      rightBtn.disabled = container.scrollLeft >= maxScroll - 2;
     }
 
     function setFilter(filterType) {
@@ -1588,6 +1641,11 @@
         closeBookingModal();
       }
     });
+
+    // Sincronizar estado de botones izq/der de bloques al hacer scroll o redimensionar
+    const blockTabsEl = document.getElementById('blockTabs');
+    blockTabsEl.addEventListener('scroll', updateBlockScrollButtons, { passive: true });
+    window.addEventListener('resize', updateBlockScrollButtons);
 
     // =========================================================================
     // INICIALIZACIÓN AL CARGAR LA PÁGINA
