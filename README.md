@@ -22,9 +22,10 @@ const RAFFLE_CONFIG = {
   yapePhone: '999000000',                     // Tu número real de Yape/Plin (9 dígitos)
   whatsappPhone: '51999000000',               // 51 + tu número de WhatsApp
   goalAmount: 15000,                          // Meta en soles
-  defaultTicketPrice: 20,                     // 20 o 25
+  ticketPrice: 20,                            // Precio por ticket: S/ 20
+  promoBundleQty: 3,                          // Promo: 3 tickets
+  promoBundlePrice: 50,                       // por S/ 50
   targetDateISO: '2026-12-12T20:00:00-05:00', // Fecha del sorteo
-  showOrganizerPreview: false,                // Oculta el selector S/ 20 vs S/ 25 en producción
   useDemoSoldTickets: false,                  // Desactiva los 210 tickets simulados
   manualSoldTickets: [1, 5, 14]               // Agrega aquí los números confirmados
 };

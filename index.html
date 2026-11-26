@@ -11,7 +11,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_PE" />
   <meta property="og:title" content="Gran Sorteo Solidario — Pro-Operación de Rodilla" />
-  <meta property="og:description" content="Elige tus números desde S/ 20, apoya mi operación de rodilla y participa por S/ 500 o Smart TV, Canasta Navideña, Audífonos y más. ¡Sorteo en vivo el 12 de Dic. 2026!" />
+  <meta property="og:description" content="Elige tus números a S/ 20 c/u (¡o 3 tickets por S/ 50!), apoya mi operación de rodilla y participa por S/ 500 o Smart TV, Canasta Navideña, Audífonos y más. ¡Sorteo en vivo el 12 de Dic. 2026!" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Gran Sorteo Solidario — Pro-Operación de Rodilla" />
   <meta name="twitter:description" content="Tu apoyo me ayuda a volver al 100%. Elige tus tickets en línea y resérvalos por WhatsApp." />
@@ -180,19 +180,6 @@
 
       <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
 
-        <!-- Barra sutil de vista previa para organizador (se oculta si showOrganizerPreview = false) -->
-        <div id="organizerPreviewBar" class="inline-flex flex-wrap items-center justify-center gap-2 bg-white border border-slate-200 rounded-full px-3.5 py-1.5 mb-6 shadow-sm text-xs text-slate-600">
-          <span class="font-semibold text-navy">Vista previa organizador:</span>
-          <div class="inline-flex bg-ice p-0.5 rounded-full border border-slate-200">
-            <button id="priceBtn20" type="button" onclick="setTicketPrice(20)" class="px-3 py-1 rounded-full font-bold transition-all bg-navy text-white shadow-xs">
-              Ticket S/ 20
-            </button>
-            <button id="priceBtn25" type="button" onclick="setTicketPrice(25)" class="px-3 py-1 rounded-full font-bold transition-all text-slate-600 hover:text-navy">
-              Ticket S/ 25
-            </button>
-          </div>
-        </div>
-
         <!-- Etiqueta superior (Pill Badge) -->
         <div class="mb-4">
           <span class="inline-flex items-center gap-2 bg-turquoise text-white font-heading font-bold text-xs sm:text-sm tracking-wider uppercase px-4 py-1.5 rounded-full shadow-sm">
@@ -243,11 +230,17 @@
             </div>
           </div>
 
-          <!-- Botones principales y Badge de Precio -->
+          <!-- Botones principales y Badge de Precio + Promo 3x50 -->
           <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3.5">
-            <div class="inline-flex items-center gap-2.5 bg-white text-navy px-5 py-3 rounded-2xl border-2 border-gold shadow-sm">
-              <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Valor del Ticket</span>
-              <span id="heroPriceBadge" class="font-heading font-black text-2xl text-navy">S/ 20</span>
+            <div class="inline-flex flex-wrap items-center justify-center gap-2.5 bg-white text-navy px-5 py-2.5 rounded-2xl border-2 border-gold shadow-sm">
+              <div class="flex items-baseline gap-1.5">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">1 Ticket</span>
+                <span id="heroPriceBadge" class="font-heading font-black text-2xl text-navy">S/ 20</span>
+              </div>
+              <span class="h-5 w-px bg-slate-200" aria-hidden="true"></span>
+              <span class="inline-flex items-center gap-1 bg-gold text-white font-heading font-extrabold text-xs sm:text-sm px-3 py-1 rounded-full shadow-xs">
+                PROMO: 3 × S/ 50
+              </span>
             </div>
             <a href="#tickets" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-turquoise hover:bg-turquoise-dark text-white font-heading font-bold text-base px-7 py-3.5 rounded-2xl shadow-md transition-all active:scale-95">
               <span>Elegir mis números ahora</span>
@@ -392,7 +385,7 @@
         <div class="text-center max-w-2xl mx-auto mb-8">
           <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy">Elige tus números</h2>
           <p class="mt-2 text-slate-600 text-sm sm:text-base">
-            Toca uno o más números disponibles (<strong id="boardPriceLabel" class="text-navy">S/ 20</strong> cada uno) o deja que la suerte elija por ti.
+            Toca uno o más números disponibles (<strong id="boardPriceLabel" class="text-navy">S/ 20 c/u</strong> • <strong class="text-gold-dark">Promo 3 × S/ 50</strong>) o deja que la suerte elija por ti.
           </p>
         </div>
 
@@ -423,8 +416,8 @@
                   </svg>
                   <span>+1 al azar</span>
                 </button>
-                <button type="button" onclick="pickRandomTickets(3)" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gold-light text-gold-dark border border-gold/40 hover:bg-gold hover:text-white transition-all active:scale-95">
-                  +3 al azar
+                <button type="button" onclick="pickRandomTickets(3)" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gold text-white border border-gold-dark/20 hover:bg-gold-dark transition-all active:scale-95 shadow-xs">
+                  +3 al azar (S/ 50)
                 </button>
               </div>
             </div>
@@ -537,7 +530,7 @@
             </div>
             <h3 class="font-heading font-extrabold text-lg text-navy">Yapea o Plinea el monto</h3>
             <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-              Realiza el pago de <strong id="stepPriceText" class="text-navy">S/ 20 por ticket</strong> al número de Yape o Plin indicado en el resumen de reserva.
+              Realiza el pago de <strong id="stepPriceText" class="text-navy">S/ 20 por ticket</strong> (o aprovecha la promo de <strong class="text-gold-dark">3 tickets por S/ 50</strong>) al número de Yape o Plin indicado en el resumen.
             </p>
           </div>
 
@@ -649,7 +642,7 @@
               </svg>
             </summary>
             <div class="px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-              ¡Sí! Puedes seleccionar todos los números disponibles que desees en un mismo pedido. El monto total se calcula automáticamente y cada ticket te da una oportunidad adicional en todos los premios.
+              ¡Sí! Cada ticket cuesta <strong>S/ 20</strong>, y además tienes la promoción de <strong>3 tickets por S/ 50</strong> (ahorras S/ 10 en cada pack de 3). El descuento se aplica automáticamente al seleccionar tus números.
             </div>
           </details>
 
@@ -758,9 +751,15 @@
           <span id="modalTicketCount" class="font-bold text-navy">0</span>
         </div>
         <p id="modalTicketNumbers" class="text-xs font-bold text-turquoise mt-1 break-words"></p>
-        <div class="mt-3 pt-3 border-t border-slate-200 flex items-center justify-between">
-          <span class="text-sm font-bold text-navy">Monto total a Yapear / Plinear:</span>
-          <span id="modalTotalAmount" class="font-heading font-black text-2xl text-navy">S/ 0</span>
+        <div class="mt-3 pt-3 border-t border-slate-200 flex items-center justify-between gap-2">
+          <div>
+            <span class="text-sm font-bold text-navy block">Monto total a Yapear / Plinear:</span>
+            <span id="modalPromoBadge" class="hidden text-xs font-bold text-emerald-700"></span>
+          </div>
+          <div class="text-right">
+            <span id="modalRegularAmount" class="hidden text-xs text-slate-400 line-through block"></span>
+            <span id="modalTotalAmount" class="font-heading font-black text-2xl text-navy">S/ 0</span>
+          </div>
         </div>
       </div>
 
@@ -846,11 +845,12 @@
       yapePhone: '999000000',                         // 9 dígitos (Perú) sin espacios
       whatsappPhone: '51999000000',                   // Código de país 51 + 9 dígitos
       goalAmount: 15000,                              // Meta total en Soles
-      defaultTicketPrice: 20,                         // Precio inicial: 20 o 25
+      ticketPrice: 20,                                // Precio unitario: S/ 20
+      promoBundleQty: 3,                              // Promoción: 3 tickets
+      promoBundlePrice: 50,                           // por S/ 50 (ahorro de S/ 10 c/pack)
       targetDateISO: '2026-12-12T20:00:00-05:00',     // Fecha y hora Lima (UTC-5)
       eventDateShort: 'Sábado 12 de Dic. 2026 • 8:00 p. m. (Hora Lima)',
       eventDateFooter: 'Sorteo transmitido en vivo para total transparencia • Sábado 12 de diciembre de 2026, 8:00 p. m.',
-      showOrganizerPreview: true,                     // Pon false en producción para ocultar el selector S/20 vs S/25
       useDemoSoldTickets: true,                       // Pon false y llena manualSoldTickets cuando inicies ventas reales
       demoSoldCount: 210,                             // Cantidad simulada en modo demo
       manualSoldTickets: []                           // Ej.: [1, 5, 14, 22, 105] cuando useDemoSoldTickets = false
@@ -859,14 +859,32 @@
     const STORAGE_KEY = 'sorteo_pro_rodilla_selected_v1';
 
     const state = {
-      ticketPrice: RAFFLE_CONFIG.defaultTicketPrice,
-      totalTickets: Math.ceil(RAFFLE_CONFIG.goalAmount / RAFFLE_CONFIG.defaultTicketPrice),
+      ticketPrice: RAFFLE_CONFIG.ticketPrice,
+      totalTickets: Math.ceil(RAFFLE_CONFIG.goalAmount / RAFFLE_CONFIG.ticketPrice),
       currentBlock: 0,
       filter: 'all',
       searchQuery: '',
       selectedTickets: new Set(),
       soldTickets: new Set()
     };
+
+    /**
+     * Calcula el precio total aplicando la promo 3 x S/ 50 automáticamente.
+     */
+    function calculatePricing(count) {
+      const unitPrice = RAFFLE_CONFIG.ticketPrice;
+      const bundleQty = RAFFLE_CONFIG.promoBundleQty;
+      const bundlePrice = RAFFLE_CONFIG.promoBundlePrice;
+
+      const bundles = Math.floor(count / bundleQty);
+      const remainder = count % bundleQty;
+      const total = bundles * bundlePrice + remainder * unitPrice;
+      const regularTotal = count * unitPrice;
+      const savings = Math.max(0, regularTotal - total);
+      const missingForNextBundle = remainder === bundleQty - 1 ? 1 : 0;
+
+      return { count, bundles, remainder, total, regularTotal, savings, missingForNextBundle };
+    }
 
     function formatPhoneDisplay(phone) {
       const digits = String(phone).replace(/\D/g, '');
@@ -964,51 +982,8 @@
     }
 
     // =========================================================================
-    // ALTERNADOR DE PRECIO DEMO (S/ 20 vs S/ 25)
+    // BARRA DE PROGRESO DE RECAUDACIÓN
     // =========================================================================
-    function setTicketPrice(price, silent = false) {
-      state.ticketPrice = price;
-      state.totalTickets = Math.ceil(RAFFLE_CONFIG.goalAmount / price);
-      state.soldTickets = loadSoldTickets();
-
-      const maxBlocks = Math.ceil(state.totalTickets / 100);
-      if (state.currentBlock >= maxBlocks) {
-        state.currentBlock = 0;
-      }
-
-      state.selectedTickets.forEach((num) => {
-        if (num > state.totalTickets || state.soldTickets.has(num)) {
-          state.selectedTickets.delete(num);
-        }
-      });
-      saveSelection();
-
-      const btn20 = document.getElementById('priceBtn20');
-      const btn25 = document.getElementById('priceBtn25');
-      if (btn20 && btn25) {
-        if (price === 20) {
-          btn20.className = 'px-3 py-1 rounded-full font-bold transition-all bg-navy text-white shadow-xs';
-          btn25.className = 'px-3 py-1 rounded-full font-bold transition-all text-slate-600 hover:text-navy';
-        } else {
-          btn25.className = 'px-3 py-1 rounded-full font-bold transition-all bg-navy text-white shadow-xs';
-          btn20.className = 'px-3 py-1 rounded-full font-bold transition-all text-slate-600 hover:text-navy';
-        }
-      }
-
-      document.getElementById('heroPriceBadge').textContent = `S/ ${price}`;
-      document.getElementById('boardPriceLabel').textContent = `S/ ${price}`;
-      document.getElementById('stepPriceText').textContent = `S/ ${price} por ticket`;
-
-      updateProgressBar();
-      renderBlockTabs();
-      renderTicketGrid();
-      updateCartUI();
-
-      if (!silent) {
-        showToast(`Vista previa actualizada: Ticket a S/ ${price} (${state.totalTickets} tickets)`);
-      }
-    }
-
     function updateProgressBar() {
       const soldCount = state.soldTickets.size;
       const availableCount = Math.max(0, state.totalTickets - soldCount);
@@ -1285,7 +1260,7 @@
     function updateCartUI() {
       const sorted = Array.from(state.selectedTickets).sort((a, b) => a - b);
       const count = sorted.length;
-      const total = count * state.ticketPrice;
+      const pricing = calculatePricing(count);
       const formattedList = sorted.map(formatTicket).join(', ');
 
       const inlineText = document.getElementById('inlineSelectedText');
@@ -1299,7 +1274,7 @@
       const floatingTotal = document.getElementById('floatingTotalAmount');
 
       if (count === 0) {
-        inlineText.textContent = 'Aún no has seleccionado ningún número.';
+        inlineText.textContent = 'Aún no has seleccionado ningún número (S/ 20 c/u • Promo 3 × S/ 50).';
         inlineClear.classList.add('hidden');
         inlineReserve.disabled = true;
         floatingBar.classList.add('hidden');
@@ -1310,15 +1285,30 @@
           createSpan(`${label}: `, 'text-turquoise'),
           formattedList,
           ' — ',
-          createSpan(`Total: S/ ${total.toLocaleString('es-PE')}`, 'font-extrabold')
+          createSpan(`Total: S/ ${pricing.total.toLocaleString('es-PE')}`, 'font-extrabold')
         );
+        if (pricing.savings > 0) {
+          inlineText.append(
+            ' ',
+            createSpan(`(¡Promo 3×S/50 aplicada: ahorras S/ ${pricing.savings}!)`, 'text-emerald-700 font-bold text-xs sm:text-sm')
+          );
+        } else if (pricing.missingForNextBundle === 1) {
+          inlineText.append(
+            ' ',
+            createSpan('(¡Agrega 1 más y llévate 3 por S/ 50!)', 'text-gold-dark font-bold text-xs sm:text-sm')
+          );
+        }
         inlineClear.classList.remove('hidden');
         inlineReserve.disabled = false;
 
         floatingCount.textContent = String(count);
-        floatingSummary.textContent = label;
+        floatingSummary.textContent = pricing.savings > 0
+          ? `${label} • Ahorras S/ ${pricing.savings}`
+          : pricing.missingForNextBundle === 1
+            ? `${label} • +1 por solo S/ 10 más`
+            : label;
         floatingList.textContent = formattedList;
-        floatingTotal.textContent = `S/ ${total.toLocaleString('es-PE')}`;
+        floatingTotal.textContent = `S/ ${pricing.total.toLocaleString('es-PE')}`;
         floatingBar.classList.remove('hidden');
       }
     }
@@ -1335,12 +1325,31 @@
         return;
       }
 
-      const total = count * state.ticketPrice;
-      document.getElementById('modalTicketCount').textContent = count > 0 ? `${count} (S/ ${state.ticketPrice} c/u)` : 'Consulta general';
+      const pricing = calculatePricing(count);
+      const countLabel = count === 0
+        ? 'Consulta general'
+        : pricing.bundles > 0
+          ? `${count} (${pricing.bundles} pack${pricing.bundles > 1 ? 's' : ''} de 3×S/50${pricing.remainder ? ` + ${pricing.remainder}×S/20` : ''})`
+          : `${count} (S/ ${RAFFLE_CONFIG.ticketPrice} c/u)`;
+
+      document.getElementById('modalTicketCount').textContent = countLabel;
       document.getElementById('modalTicketNumbers').textContent = count > 0
         ? sorted.map(formatTicket).join(', ')
         : 'Aún sin números seleccionados (puedes coordinar directo por WhatsApp).';
-      document.getElementById('modalTotalAmount').textContent = `S/ ${total.toLocaleString('es-PE')}`;
+
+      const promoBadge = document.getElementById('modalPromoBadge');
+      const regularAmount = document.getElementById('modalRegularAmount');
+      if (pricing.savings > 0) {
+        promoBadge.textContent = `Promo 3 × S/ 50 aplicada (ahorras S/ ${pricing.savings})`;
+        promoBadge.classList.remove('hidden');
+        regularAmount.textContent = `S/ ${pricing.regularTotal.toLocaleString('es-PE')}`;
+        regularAmount.classList.remove('hidden');
+      } else {
+        promoBadge.classList.add('hidden');
+        regularAmount.classList.add('hidden');
+      }
+
+      document.getElementById('modalTotalAmount').textContent = `S/ ${pricing.total.toLocaleString('es-PE')}`;
 
       updateWhatsAppPreview();
 
@@ -1364,7 +1373,7 @@
     function buildWhatsAppMessage() {
       const sorted = Array.from(state.selectedTickets).sort((a, b) => a - b);
       const count = sorted.length;
-      const total = count * state.ticketPrice;
+      const pricing = calculatePricing(count);
       const buyerName = document.getElementById('buyerNameInput').value.trim();
       const greeting = buyerName ? `Hola, soy ${buyerName}.` : 'Hola.';
 
@@ -1373,7 +1382,8 @@
       }
 
       const list = sorted.map(formatTicket).join(', ');
-      return `${greeting} Quiero reservar ${count} ticket(s) para el Gran Sorteo Solidario Pro-Operación de Rodilla:\n• Números: ${list}\n• Total a Yapear/Plinear: S/ ${total.toLocaleString('es-PE')}\n\nEnvío mi captura de pago para confirmar mi registro en la lista pública.`;
+      const promoNote = pricing.savings > 0 ? ` (Promo 3×S/50 aplicada, ahorro S/ ${pricing.savings})` : '';
+      return `${greeting} Quiero reservar ${count} ticket(s) para el Gran Sorteo Solidario Pro-Operación de Rodilla:\n• Números: ${list}\n• Total a Yapear/Plinear: S/ ${pricing.total.toLocaleString('es-PE')}${promoNote}\n\nEnvío mi captura de pago para confirmar mi registro en la lista pública.`;
     }
 
     function updateWhatsAppPreview() {
@@ -1424,7 +1434,7 @@
     async function shareRaffle() {
       const shareData = {
         title: 'Gran Sorteo Solidario — Pro-Operación de Rodilla',
-        text: `¡Apoya el Gran Sorteo Solidario Pro-Operación de Rodilla! Elige tus números desde S/ ${state.ticketPrice} y participa por grandes premios:`,
+        text: `¡Apoya el Gran Sorteo Solidario Pro-Operación de Rodilla! Tickets a S/ ${RAFFLE_CONFIG.ticketPrice} c/u o ${RAFFLE_CONFIG.promoBundleQty} por S/ ${RAFFLE_CONFIG.promoBundlePrice}. Elige tus números aquí:`,
         url: window.location.href
       };
 
@@ -1487,16 +1497,16 @@
       document.getElementById('eventDateBadge').textContent = RAFFLE_CONFIG.eventDateShort;
       document.getElementById('footerEventDate').textContent = RAFFLE_CONFIG.eventDateFooter;
 
-      if (!RAFFLE_CONFIG.showOrganizerPreview) {
-        document.getElementById('organizerPreviewBar').classList.add('hidden');
-      }
       if (!RAFFLE_CONFIG.useDemoSoldTickets) {
         document.getElementById('demoDataTag').classList.add('hidden');
       }
 
       state.soldTickets = loadSoldTickets();
       restoreSelection();
-      setTicketPrice(RAFFLE_CONFIG.defaultTicketPrice, true);
+      updateProgressBar();
+      renderBlockTabs();
+      renderTicketGrid();
+      updateCartUI();
 
       updateCountdown();
       setInterval(updateCountdown, 1000);
