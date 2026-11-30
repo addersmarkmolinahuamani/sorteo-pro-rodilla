@@ -1024,9 +1024,9 @@
     /**
      * Interpreta las filas del Google Sheet:
      * Columna A: Ticket(s) (ej. "14", "#014", o "14, 15, 16")
-     * Columna B: Estado (opcional; si dice Disponible/Pendiente/Cancelado/Anulado se ignora)
+     * Columna B: Estado ("Vendido" o "Pendiente" bloquean el número en la web)
      * Columna C: Participante (opcional, solo referencia del organizador)
-     * Columna D: Monto (opcional, suma real recaudada en S/)
+     * Columna D: Monto (opcional, solo referencia del organizador)
      */
     function parseSoldFromSheet(csvText) {
       const rows = parseCsvRows(csvText);
@@ -1034,7 +1034,7 @@
       let raisedSum = 0;
       let hasExplicitAmounts = false;
 
-      const ignoredStates = new Set(['disponible', 'libre', 'pendiente', 'cancelado', 'anulado', 'rechazado']);
+      const ignoredStates = new Set(['disponible', 'libre', 'cancelado', 'anulado', 'rechazado']);
 
       rows.forEach((cols, idx) => {
         if (!cols.length) return;

@@ -21,7 +21,7 @@ Landing page interactiva para gestionar y difundir el **Gran Sorteo Solidario Pr
 
    - Puedes escribir **un número por fila** (`14` o `014`) o **varios separados por coma** (`21, 22, 23`) cuando alguien compra un pack de 3 × S/ 50.
    - La columna `Monto` es opcional: si la llenas, la barra de progreso muestra el total real recaudado en soles; si la dejas vacía, calcula automáticamente `tickets × S/ 20`.
-   - Si en `Estado` escribes `Pendiente`, `Disponible`, `Cancelado` o `Anulado`, la web ignora esa fila y no marca el ticket como vendido.
+   - Tanto el estado `Vendido` como `Pendiente` (separado mientras llega el pago) bloquean los números en la grilla pública para evitar ventas duplicadas.
 
 2. En Google Sheets ve a **Archivo → Compartir → Publicar en la web**:
    - Elige tu hoja (ej. `Hoja 1`), selecciona formato **Valores separados por comas (.csv)** y haz clic en **Publicar**.
