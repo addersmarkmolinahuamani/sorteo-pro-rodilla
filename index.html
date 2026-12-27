@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gran Sorteo Solidario — Pro-Operación de Rodilla</title>
-  <meta name="description" content="Participa en el Gran Sorteo Solidario Pro-Operación de Rodilla. Elige tus números disponibles, apoya esta causa de salud y participa por grandes premios en vivo." />
+  <title>Resultados y Ganadores — Gran Sorteo Solidario Pro-Operación de Rodilla</title>
+  <meta name="description" content="¡Muchas gracias por tu apoyo! Conoce a los 13 ganadores oficiales del Gran Sorteo Solidario Pro-Operación de Rodilla, mira la repetición en Facebook (Adders Mark Molina Huamani) y revisa la etapa de entrega de premios." />
   <meta name="theme-color" content="#002F6C" />
 
   <!-- Open Graph / WhatsApp / Redes Sociales -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_PE" />
-  <meta property="og:title" content="Gran Sorteo Solidario — Pro-Operación de Rodilla" />
-  <meta property="og:description" content="Elige tus números a S/ 20 c/u (¡o 3 tickets por S/ 50!), apoya mi operación de rodilla y participa por un Smart TV de 32&quot;, 2 Kits Gamer para PC, 2 Parlantes Bluetooth, Ventilador, Canasta Navideña y más." />
+  <meta property="og:title" content="Ganadores Oficiales — Gran Sorteo Solidario Pro-Operación de Rodilla" />
+  <meta property="og:description" content="El sorteo ya se realizó el sábado 26 de diciembre de 2026. Revisa la lista de los 13 ganadores, mira la repetición en Facebook (Adders Mark Molina Huamani) y coordina la entrega de premios." />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Gran Sorteo Solidario — Pro-Operación de Rodilla" />
-  <meta name="twitter:description" content="Tu apoyo me ayuda a volver al 100%. Elige tus tickets en línea y resérvalos por WhatsApp." />
+  <meta name="twitter:title" content="Ganadores Oficiales — Gran Sorteo Solidario Pro-Operación de Rodilla" />
+  <meta name="twitter:description" content="Gracias por ayudarme en mi operación de rodilla. Conoce a los 13 ganadores y mira la repetición del sorteo en Facebook: Adders Mark Molina Huamani." />
 
   <!-- Favicon SVG embebido -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23002F6C'/%3E%3Cpath d='M32 14v36M14 32h36' stroke='%23D9A026' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E" />
@@ -71,27 +71,12 @@
     h1, h2, h3, h4, .font-heading {
       font-family: 'Montserrat', sans-serif;
     }
-    .countdown-tick {
-      transition: transform 0.2s ease;
+    :target {
+      scroll-margin-top: 5rem;
     }
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
-    }
-    /* Estilos para <dialog> nativo */
-    dialog#bookingModal::backdrop {
-      background-color: rgba(0, 31, 74, 0.72);
-      backdrop-filter: blur(4px);
-    }
-    dialog#bookingModal[open] {
-      animation: modalFadeIn 0.18s ease-out;
-    }
-    @keyframes modalFadeIn {
-      from { opacity: 0; transform: translateY(8px) scale(0.98); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
+    :where(a:any-link, button, summary):focus-visible {
+      outline: 3px solid #0097B2;
+      outline-offset: 2px;
     }
     /* Acordeón FAQ */
     details > summary {
@@ -112,6 +97,10 @@
   <!-- 1. BARRA DE NAVEGACIÓN SUPERIOR FIJA (STICKY NAVBAR)                  -->
   <!-- ===================================================================== -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <a href="#contenido-principal" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-navy focus:text-white focus:px-4 focus:py-2 focus:rounded-xl focus:font-bold focus:shadow-lg">
+      Saltar al contenido principal
+    </a>
+
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between gap-2 h-16">
         <!-- Logo / Marca -->
@@ -128,27 +117,29 @@
         </a>
 
         <!-- Enlaces de navegación (Escritorio) -->
-        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 shrink-0">
-          <a href="#premios" class="hover:text-navy transition-colors">Premios</a>
-          <a href="#tickets" class="hover:text-navy transition-colors">Elegir Ticket</a>
-          <a href="#como-participar" class="hover:text-navy transition-colors">Cómo Participar</a>
-          <a href="#transparencia" class="hover:text-navy transition-colors">Transparencia</a>
-          <a href="#faq" class="hover:text-navy transition-colors">Preguntas</a>
+        <nav aria-label="Principal" class="hidden md:flex items-center shrink-0">
+          <ul class="flex items-center gap-6 text-sm font-medium text-slate-600">
+            <li><a href="#ganadores" class="hover:text-navy transition-colors">Ganadores</a></li>
+            <li><a href="#repeticion" class="hover:text-navy transition-colors">Repetición</a></li>
+            <li><a href="#entrega-premios" class="hover:text-navy transition-colors">Entrega de Premios</a></li>
+            <li><a href="#transparencia" class="hover:text-navy transition-colors">La Causa</a></li>
+            <li><a href="#faq" class="hover:text-navy transition-colors">Preguntas</a></li>
+          </ul>
         </nav>
 
         <!-- Botones CTA y Menú Móvil -->
         <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <button type="button" onclick="shareRaffle()" aria-label="Compartir sorteo" title="Compartir sorteo" class="inline-flex items-center justify-center p-2 sm:p-2.5 rounded-xl bg-ice hover:bg-turquoise-light text-navy hover:text-turquoise transition-colors">
+          <button type="button" data-action="share" aria-label="Compartir resultados" title="Compartir resultados" class="inline-flex items-center justify-center p-2 sm:p-2.5 rounded-xl bg-ice hover:bg-turquoise-light text-navy hover:text-turquoise transition-colors">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z" />
             </svg>
           </button>
 
-          <a href="#tickets" class="inline-flex items-center gap-1.5 bg-navy hover:bg-navy-light text-white font-heading font-bold text-xs sm:text-sm px-3 py-2 sm:px-4 sm:py-2.5 rounded-xl shadow-sm transition-all active:scale-95 whitespace-nowrap">
-            <svg class="w-4 h-4 text-gold shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
-              <path d="M2 6a2 2 0 012-2h12a2 2 0 012 2v2a2 2 0 100 4v2a2 2 0 01-2 2H4a2 2 0 01-2-2v-2a2 2 0 100-4V6z" />
+          <a href="#ganadores" class="inline-flex items-center gap-1.5 bg-navy hover:bg-navy-light text-white font-heading font-bold text-xs sm:text-sm px-3 py-2 sm:px-4 sm:py-2.5 rounded-xl shadow-sm transition-all active:scale-95 whitespace-nowrap">
+            <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 002.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 012.916.52 6.003 6.003 0 01-5.395 4.972m0 0a6.726 6.726 0 01-2.749 1.35m0 0a6.772 6.772 0 01-3.044 0" />
             </svg>
-            <span>Comprar Ticket</span>
+            <span><span class="hidden sm:inline">Ver </span>Ganadores</span>
           </a>
 
           <button id="mobileMenuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden p-1.5 rounded-xl text-slate-600 hover:bg-ice hover:text-navy transition-colors">
@@ -162,73 +153,93 @@
 
     <!-- Menú desplegable móvil -->
     <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 py-3 space-y-1 shadow-md">
-      <a href="#premios" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice hover:text-navy">Premios por Sortear</a>
-      <a href="#tickets" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice hover:text-navy">Elegir Ticket</a>
-      <a href="#como-participar" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice hover:text-navy">Cómo Participar</a>
-      <a href="#transparencia" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice hover:text-navy">Transparencia de la Causa</a>
-      <a href="#faq" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice hover:text-navy">Preguntas Frecuentes</a>
+      <a href="#ganadores" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice hover:text-navy">Ganadores</a>
+      <a href="#repeticion" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice hover:text-navy">Repetición</a>
+      <a href="#entrega-premios" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice hover:text-navy">Entrega de Premios</a>
+      <a href="#transparencia" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice hover:text-navy">La Causa</a>
+      <a href="#faq" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice hover:text-navy">Preguntas</a>
     </div>
   </header>
 
   <main>
     <!-- ===================================================================== -->
-    <!-- 2. SECCIÓN HERO CON CONTADOR REGRESIVO Y PROGRESO DE META             -->
+    <!-- 2. SECCIÓN HERO: ESTADO POST-SORTEO, AGRADECIMIENTO Y REPETICIÓN      -->
     <!-- ===================================================================== -->
-    <section id="inicio" class="relative overflow-hidden bg-gradient-to-b from-ice via-white to-white pt-6 pb-14 sm:pt-9 sm:pb-20">
+    <section id="inicio" class="relative overflow-hidden bg-gradient-to-b from-ice via-white to-white pt-8 pb-14 sm:pt-12 sm:pb-20">
       <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-turquoise/10 blur-3xl"></div>
       <div class="pointer-events-none absolute top-40 -left-24 w-80 h-80 rounded-full bg-navy/5 blur-3xl"></div>
 
       <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-
-        <!-- Anuncio destacado sobre la transmisión en vivo -->
-        <aside id="liveAnnouncementBanner" aria-label="Aviso sobre la transmisión en vivo" class="max-w-3xl mx-auto mb-6 rounded-2xl bg-gold-light border-2 border-gold/60 px-4 py-3.5 sm:px-5 sm:py-4 shadow-card text-left">
-          <div class="flex items-start sm:items-center gap-3 sm:gap-4">
-            <div class="w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center shrink-0 shadow-xs" aria-hidden="true">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z" />
-              </svg>
-            </div>
-            <div class="min-w-0 flex-1">
-              <span class="inline-flex items-center gap-1.5 bg-navy text-white font-heading font-bold text-[10px] sm:text-[11px] uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-1">
-                <span class="w-1.5 h-1.5 rounded-full bg-gold motion-safe:animate-pulse" aria-hidden="true"></span>
-                Aviso importante
-              </span>
-              <p class="text-sm sm:text-base text-navy font-semibold leading-snug">
-                Una vez terminado el conteo regresivo, aparecerá aquí el enlace para la transmisión en vivo del sorteo.
-              </p>
-            </div>
-          </div>
-        </aside>
-
-        <!-- Etiqueta superior (Pill Badge) -->
+        <!-- Etiqueta superior de estado -->
         <div class="mb-4">
-          <span class="inline-flex items-center gap-2 bg-turquoise text-white font-heading font-bold text-xs sm:text-sm tracking-wider uppercase px-4 py-1.5 rounded-full shadow-sm">
-            <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
-            ACTIVIDAD SOLIDARIA PRO-SALUD
+          <span class="inline-flex items-center gap-2 bg-turquoise text-white font-heading font-bold text-[11px] sm:text-xs tracking-wider uppercase px-4 py-1.5 rounded-full shadow-sm">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            SORTEO REALIZADO • ETAPA DE ENTREGA DE PREMIOS
           </span>
         </div>
 
         <!-- Título y subtítulo -->
-        <h1 class="font-heading font-black text-4xl sm:text-5xl md:text-6xl text-navy tracking-tight leading-tight">
+        <h1 id="contenido-principal" tabindex="-1" class="font-heading font-black text-4xl sm:text-5xl md:text-6xl text-navy tracking-tight leading-tight">
           Gran Sorteo Solidario
         </h1>
         <p class="mt-3 sm:mt-4 text-base sm:text-xl text-slate-600 max-w-2xl mx-auto font-medium">
-          <span class="text-turquoise font-bold">Pro-Operación de Rodilla</span> — Tu apoyo me ayuda a volver al 100%
+          <span class="text-turquoise font-bold">Pro-Operación de Rodilla</span> — ¡Muchas gracias a todos por su apoyo!
+        </p>
+        <p class="mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
+          El sorteo se llevó a cabo en vivo el <strong class="text-navy">sábado 26 de diciembre de 2026</strong>.
+          Con gran alegría compartimos la lista oficial de los <strong class="text-navy">13 ganadores</strong>; ahora nos encontramos en la <strong class="text-navy">etapa de coordinación y entrega de premios</strong>.
         </p>
 
-        <!-- Banner destacado de Transmisión en Vivo (Facebook Live) -->
-        <div class="mt-7 max-w-3xl mx-auto bg-gradient-to-r from-[#1877F2] to-navy rounded-3xl p-5 sm:p-6 text-white shadow-soft border border-white/20">
+        <!-- Tarjeta de Resumen de Estado Post-Sorteo -->
+        <div class="mt-8 sm:mt-10 max-w-3xl mx-auto bg-navy rounded-3xl p-5 sm:p-8 text-white shadow-soft border border-navy-light/40">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
+            <div class="bg-white/10 rounded-2xl p-4 border border-gold/40">
+              <p class="text-[11px] font-heading font-bold uppercase tracking-wider text-gold-light">Estado Actual</p>
+              <p class="font-heading font-extrabold text-lg sm:text-xl text-gold mt-1">Entrega de premios</p>
+              <p class="text-xs text-slate-200 mt-0.5">Etapa en curso</p>
+            </div>
+            <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+              <p class="text-[11px] font-heading font-bold uppercase tracking-wider text-turquoise-light">Fecha del Sorteo</p>
+              <p class="font-heading font-extrabold text-lg sm:text-xl text-white mt-1">26 de Dic. 2026</p>
+              <p class="text-xs text-slate-200 mt-0.5">8:00 p. m. • Hora Lima</p>
+            </div>
+            <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+              <p class="text-[11px] font-heading font-bold uppercase tracking-wider text-turquoise-light">Ganadores Oficiales</p>
+              <p class="font-heading font-extrabold text-lg sm:text-xl text-white mt-1">13 premios</p>
+              <p class="text-xs text-slate-200 mt-0.5">8 principales + 5 Yapes</p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a href="#ganadores" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-turquoise hover:bg-turquoise-dark text-white font-heading font-bold text-sm sm:text-base px-6 py-3.5 rounded-2xl shadow-md transition-all active:scale-95">
+              <span>Ver lista de ganadores</span>
+              <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+              </svg>
+            </a>
+            <a href="#entrega-premios" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/25 font-heading font-bold text-sm sm:text-base px-6 py-3.5 rounded-2xl transition-all active:scale-95">
+              <span>Coordinar entrega</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Banner destacado de Repetición en Facebook -->
+        <aside id="repeticion" aria-label="Repetición de la transmisión en Facebook" class="mt-7 max-w-3xl mx-auto bg-gradient-to-r from-[#1877F2] to-navy rounded-3xl p-5 sm:p-6 text-white shadow-soft border border-white/20">
           <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
             <div class="space-y-1.5">
-              <span class="inline-flex items-center gap-2 bg-red-600 text-white font-heading font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-3 py-1 rounded-full shadow-xs">
-                <span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
-                TRANSMISIÓN EN VIVO
+              <span class="inline-flex items-center gap-2 bg-white/20 text-white font-heading font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-3 py-1 rounded-full">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M6.3 2.84A1.5 1.5 0 004 4.11v11.78a1.5 1.5 0 002.3 1.27l9.344-5.891a1.5 1.5 0 000-2.538L6.3 2.841z" />
+                </svg>
+                REPETICIÓN DISPONIBLE
               </span>
               <h2 class="font-heading font-extrabold text-lg sm:text-xl text-white">
-                ¡Sigue el sorteo en vivo por Facebook!
+                Mira la repetición completa del sorteo en Facebook
               </h2>
               <p class="text-xs sm:text-sm text-blue-100 leading-relaxed">
-                También puedes encontrar la transmisión directamente en mi perfil de Facebook:
+                ¿Te perdiste el en vivo o quieres volver a verlo? La grabación completa del sorteo está disponible en mi Facebook:
                 <strong class="text-white">Adders Mark Molina Huamani</strong>
               </p>
             </div>
@@ -241,467 +252,460 @@
               <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
               </svg>
-              <span>Ver transmisión en vivo</span>
+              <span>Ver repetición en Facebook</span>
             </a>
           </div>
-        </div>
-
-        <!-- Tarjeta del Contador Regresivo en Vivo -->
-        <div class="mt-8 sm:mt-10 max-w-3xl mx-auto bg-navy rounded-3xl p-4 sm:p-8 text-white shadow-soft border border-navy-light/40">
-          <div class="flex flex-col sm:flex-row items-center justify-between gap-2 pb-5 mb-5 border-b border-white/15">
-            <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold text-turquoise-light uppercase tracking-wider">
-              <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-              <span id="countdownStatusLabel">Falta poco para el gran sorteo en vivo</span>
-            </div>
-            <span id="eventDateBadge" class="text-xs sm:text-sm font-medium text-gold bg-white/10 px-3 py-1 rounded-full">
-              Sábado 26 de Dic. 2026 • 8:00 p. m. (Hora Lima)
-            </span>
-          </div>
-
-          <!-- Bloques de Días / Horas / Minutos / Segundos -->
-          <div id="countdownGrid" class="grid grid-cols-4 gap-1.5 sm:gap-5">
-            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-0.5 sm:px-2 border border-white/10">
-              <div id="cdDays" class="font-heading font-black text-3xl sm:text-5xl text-white tabular-nums">00</div>
-              <div class="text-[9px] sm:text-xs font-semibold uppercase tracking-tight sm:tracking-wider text-turquoise-light mt-1">Días</div>
-            </div>
-            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-0.5 sm:px-2 border border-white/10">
-              <div id="cdHours" class="font-heading font-black text-3xl sm:text-5xl text-white tabular-nums">00</div>
-              <div class="text-[9px] sm:text-xs font-semibold uppercase tracking-tight sm:tracking-wider text-turquoise-light mt-1">Horas</div>
-            </div>
-            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-0.5 sm:px-2 border border-white/10">
-              <div id="cdMinutes" class="font-heading font-black text-3xl sm:text-5xl text-white tabular-nums">00</div>
-              <div class="text-[9px] sm:text-xs font-semibold uppercase tracking-tight sm:tracking-wider text-turquoise-light mt-1">Minutos</div>
-            </div>
-            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-0.5 sm:px-2 border border-gold/40">
-              <div id="cdSeconds" class="font-heading font-black text-3xl sm:text-5xl text-gold tabular-nums countdown-tick">00</div>
-              <div class="text-[9px] sm:text-xs font-semibold uppercase tracking-tight sm:tracking-wider text-gold-light mt-1">Segundos</div>
-            </div>
-          </div>
-
-          <!-- Aviso de transmisión en vivo junto al contador -->
-          <div id="countdownLiveNotice" class="mt-5 rounded-2xl bg-navy-dark/55 border border-gold/40 px-4 py-3 flex items-center justify-center gap-2.5 text-left sm:text-center">
-            <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z" />
-            </svg>
-            <p class="text-xs sm:text-sm text-slate-100 leading-snug">
-              <strong class="text-gold">Transmisión en vivo:</strong> Al finalizar el conteo regresivo, aquí aparecerá el enlace para conectarte al sorteo.
-            </p>
-          </div>
-
-          <!-- Botones principales y Badge de Precio + Promo 3x50 -->
-          <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3.5">
-            <div class="inline-flex flex-wrap items-center justify-center gap-2.5 bg-white text-navy px-5 py-2.5 rounded-2xl border-2 border-gold shadow-sm">
-              <div class="flex items-baseline gap-1.5">
-                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">1 Ticket</span>
-                <span id="heroPriceBadge" class="font-heading font-black text-2xl text-navy">S/ 20</span>
-              </div>
-              <span class="h-5 w-px bg-slate-200" aria-hidden="true"></span>
-              <span class="inline-flex items-center gap-1 bg-gold text-white font-heading font-extrabold text-xs sm:text-sm px-3 py-1 rounded-full shadow-xs">
-                PROMO: 3 × S/ 50
-              </span>
-            </div>
-            <a href="#tickets" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-turquoise hover:bg-turquoise-dark text-white font-heading font-bold text-base px-7 py-3.5 rounded-2xl shadow-md transition-all active:scale-95">
-              <span>Elegir mis números ahora</span>
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-              </svg>
-            </a>
-          </div>
-        </div>
-
+        </aside>
       </div>
     </section>
 
     <!-- ===================================================================== -->
-    <!-- 3. SECCIÓN DE PREMIOS ("PREMIOS POR SORTEAR")                         -->
+    <!-- 3. SECCIÓN DE GANADORES OFICIALES (13 PREMIOS)                        -->
     <!-- ===================================================================== -->
-    <section id="premios" class="py-14 sm:py-20 bg-ice/70 border-y border-slate-200/70">
+    <section id="ganadores" class="py-14 sm:py-20 bg-ice/70 border-y border-slate-200/70">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
           <span class="inline-block text-xs font-heading font-bold uppercase tracking-widest text-gold-dark bg-gold-light border border-gold/30 px-3.5 py-1 rounded-full mb-3">
-            8 Premios • 8 Oportunidades de Ganar
+            Resultados Oficiales • 13 Premios
           </span>
-          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy">Premios por Sortear</h2>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy">Ganadores del Sorteo</h2>
           <p class="mt-2.5 text-slate-600 text-sm sm:text-base">
-            Con tu ticket participas automáticamente por todos los premios en el sorteo transmitido en vivo.
+            ¡Felicidades a cada una de las personas ganadoras! Si tu nombre figura aquí, revisa la sección de
+            <a href="#entrega-premios" class="text-turquoise-dark font-semibold underline underline-offset-2 hover:text-navy">entrega de premios</a>
+            para coordinar la recepción.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
-          <!-- 1.er Premio -->
-          <article class="relative bg-white rounded-2xl p-6 border-2 border-gold/60 shadow-card hover:-translate-y-1 transition-all flex flex-col">
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center gap-1 bg-gold text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full shadow-xs">
-                1.er Premio
-              </span>
-              <span class="text-[11px] font-semibold text-gold-dark">Premio Mayor</span>
-            </div>
-            <div class="w-14 h-14 rounded-2xl bg-gold-light text-gold-dark flex items-center justify-center mb-4">
-              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M6 20.25h12m-7.5-3v3m3-3v3m-10.125-3h17.25c.621 0 1.125-.504 1.125-1.125V4.875c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125z" />
-              </svg>
-            </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Smart TV de 32"</h3>
-            <p class="mt-2 text-sm text-slate-600 flex-1">
-              Premio mayor: televisor Smart TV de 32" ideal para disfrutar películas, series y tus apps favoritas.
-            </p>
-          </article>
+        <!-- Premios Principales (1.er al 8.vo Premio) -->
+        <div>
+          <h3 class="font-heading font-extrabold text-xl sm:text-2xl text-navy mb-5 text-center sm:text-left">
+            Premios Principales (1.er al 8.vo Premio)
+          </h3>
 
-          <!-- 2.do Premio -->
-          <article class="relative bg-white rounded-2xl p-6 border-2 border-turquoise/50 shadow-card hover:-translate-y-1 transition-all flex flex-col">
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center bg-turquoise text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
-                2.do Premio
-              </span>
-              <span class="text-[11px] font-semibold text-turquoise-dark">Kit 5 en 1</span>
-            </div>
-            <div class="w-14 h-14 rounded-2xl bg-turquoise-light text-turquoise flex items-center justify-center mb-4">
-              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
-              </svg>
-            </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Kit de Periféricos Gamer para PC</h3>
-            <p class="mt-2 text-sm text-slate-600 flex-1">
-              Incluye: <strong>cámara web 2K + mouse gamer + parlante + audífono + mouse pad</strong>.
-            </p>
-          </article>
-
-          <!-- 3.er Premio -->
-          <article class="relative bg-white rounded-2xl p-6 border-2 border-turquoise/50 shadow-card hover:-translate-y-1 transition-all flex flex-col">
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center bg-turquoise text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
-                3.er Premio
-              </span>
-              <span class="text-[11px] font-semibold text-turquoise-dark">Kit 5 en 1</span>
-            </div>
-            <div class="w-14 h-14 rounded-2xl bg-turquoise-light text-turquoise flex items-center justify-center mb-4">
-              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
-              </svg>
-            </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Kit de Periféricos Gamer para PC</h3>
-            <p class="mt-2 text-sm text-slate-600 flex-1">
-              Incluye: <strong>cámara web 2K + mouse gamer + parlante + audífono + mouse pad</strong>.
-            </p>
-          </article>
-
-          <!-- 4.to Premio -->
-          <article class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-card hover:-translate-y-1 transition-all flex flex-col">
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center bg-navy text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
-                4.to Premio
-              </span>
-            </div>
-            <div class="w-14 h-14 rounded-2xl bg-turquoise-light text-turquoise flex items-center justify-center mb-4">
-              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z" />
-              </svg>
-            </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Canasta Navideña Premium</h3>
-            <p class="mt-2 text-sm text-slate-600 flex-1">
-              Surtida con panetón, espumante, chocolates y productos seleccionados para fiestas.
-            </p>
-          </article>
-
-          <!-- 5.to Premio -->
-          <article class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-card hover:-translate-y-1 transition-all flex flex-col">
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center bg-slate-700 text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
-                5.to Premio
-              </span>
-            </div>
-            <div class="w-14 h-14 rounded-2xl bg-gold-light text-gold-dark flex items-center justify-center mb-4">
-              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 6v.75m0 3v.75m0 3v.75m0 3V18m-9-5.25h5.25M7.5 15h3M3.375 5.25c-.621 0-1.125.504-1.125 1.125v3.026a2.999 2.999 0 010 5.198v3.026c0 .621.504 1.125 1.125 1.125h17.25c.621 0 1.125-.504 1.125-1.125v-3.026a2.999 2.999 0 010-5.198V6.375c0-.621-.504-1.125-1.125-1.125H3.375z" />
-              </svg>
-            </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Vale de Consumo</h3>
-            <p class="mt-2 text-sm text-slate-600 flex-1">
-              Vale por S/ 150 en restaurante o supermercado a elegir por el ganador.
-            </p>
-          </article>
-
-          <!-- 6.to Premio -->
-          <article class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-card hover:-translate-y-1 transition-all flex flex-col">
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center bg-navy text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
-                6.to Premio
-              </span>
-              <span class="text-[11px] font-semibold text-slate-500">Para el Verano</span>
-            </div>
-            <div class="w-14 h-14 rounded-2xl bg-turquoise-light text-turquoise flex items-center justify-center mb-4">
-              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 12c0-2.5 2-4.5 4.5-4.5S21 9.5 21 12s-2 4.5-4.5 4.5M12 12c0 2.5-2 4.5-4.5 4.5S3 14.5 3 12s2-4.5 4.5-4.5M12 12c-2.5 0-4.5-2-4.5-4.5S9.5 3 12 3s4.5 2 4.5 4.5M12 12c2.5 0 4.5 2 4.5 4.5S14.5 21 12 21s-4.5-2-4.5-4.5" />
-                <circle cx="12" cy="12" r="1.5" fill="currentColor" />
-              </svg>
-            </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Ventilador</h3>
-            <p class="mt-2 text-sm text-slate-600 flex-1">
-              Ideal para refrescar tu hogar u oficina justo a tiempo para la temporada de verano.
-            </p>
-          </article>
-
-          <!-- 7.mo Premio -->
-          <article class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-card hover:-translate-y-1 transition-all flex flex-col">
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center bg-turquoise text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
-                7.mo Premio
-              </span>
-              <span class="text-[11px] font-semibold text-slate-500">Audio Portátil</span>
-            </div>
-            <div class="w-14 h-14 rounded-2xl bg-ice text-navy flex items-center justify-center mb-4">
-              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
-              </svg>
-            </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Parlante Bluetooth</h3>
-            <p class="mt-2 text-sm text-slate-600 flex-1">
-              Parlante inalámbrico portátil con gran sonido para llevar tu música a donde vayas.
-            </p>
-          </article>
-
-          <!-- 8.vo Premio -->
-          <article class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-card hover:-translate-y-1 transition-all flex flex-col">
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center bg-turquoise text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
-                8.vo Premio
-              </span>
-              <span class="text-[11px] font-semibold text-slate-500">Audio Portátil</span>
-            </div>
-            <div class="w-14 h-14 rounded-2xl bg-ice text-navy flex items-center justify-center mb-4">
-              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
-              </svg>
-            </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Parlante Bluetooth</h3>
-            <p class="mt-2 text-sm text-slate-600 flex-1">
-              Parlante inalámbrico portátil con gran sonido para llevar tu música a donde vayas.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================== -->
-    <!-- 4. TABLERO INTERACTIVO DE TICKETS ("ELIGE TUS NÚMEROS")               -->
-    <!-- ===================================================================== -->
-    <section id="tickets" class="py-14 sm:py-20 bg-white">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-8">
-          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy">Elige tus números</h2>
-          <p class="mt-2 text-slate-600 text-sm sm:text-base">
-            Toca uno o más números disponibles (<strong id="boardPriceLabel" class="text-navy">S/ 20 c/u</strong> • <strong class="text-gold-dark">Promo 3 × S/ 50</strong>) o deja que la suerte elija por ti.
-          </p>
-        </div>
-
-        <!-- Contenedor principal del tablero -->
-        <div class="bg-ice rounded-3xl p-4 sm:p-7 border border-slate-200/90 shadow-card">
-
-          <!-- Controles superiores: Filtros + Suerte Rápida + Buscador -->
-          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-slate-200">
-            <!-- Botones de filtro + Selección aleatoria -->
-            <div class="flex flex-wrap items-center gap-2">
-              <button type="button" data-filter="all" onclick="setFilter('all')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-navy text-white shadow-xs transition-all">
-                Todos
-              </button>
-              <button type="button" data-filter="available" onclick="setFilter('available')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-navy transition-all">
-                Disponibles
-              </button>
-              <button type="button" data-filter="sold" onclick="setFilter('sold')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-navy transition-all">
-                Vendidos
-              </button>
-
-              <span class="hidden sm:inline-block h-6 w-px bg-slate-300 mx-1" aria-hidden="true"></span>
-
-              <!-- Botones de Suerte Rápida (al azar) -->
-              <div class="inline-flex items-center gap-1.5">
-                <button type="button" onclick="pickRandomTickets(1)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gold-light text-gold-dark border border-gold/40 hover:bg-gold hover:text-white transition-all active:scale-95">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 12c0-1.232-.046-2.453-.138-3.662a4.006 4.006 0 00-3.7-3.7 48.678 48.678 0 00-7.324 0 4.006 4.006 0 00-3.7 3.7c-.017.22-.032.441-.046.662M19.5 12l3-3m-3 3l-3-3m-12 3c0 1.232.046 2.453.138 3.662a4.006 4.006 0 003.7 3.7 48.656 48.656 0 007.324 0 4.006 4.006 0 003.7-3.7c.017-.22.032-.441.046-.662M4.5 12l3 3m-3-3l-3 3" />
+          <ol role="list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+            <!-- 1.er Premio -->
+            <li class="flex">
+              <article class="relative w-full bg-white rounded-2xl p-6 border-2 border-gold/70 shadow-card flex flex-col">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="inline-flex items-center bg-gold text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full shadow-xs">
+                    1.er Premio
+                  </span>
+                  <span class="text-[11px] font-semibold text-gold-dark">Premio Mayor</span>
+                </div>
+                <div class="w-14 h-14 rounded-2xl bg-gold-light text-gold-dark flex items-center justify-center mb-4">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 20.25h12m-7.5-3v3m3-3v3m-10.125-3h17.25c.621 0 1.125-.504 1.125-1.125V4.875c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125z" />
                   </svg>
-                  <span>+1 al azar</span>
-                </button>
-                <button type="button" onclick="pickRandomTickets(3)" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gold text-white border border-gold-dark/20 hover:bg-gold-dark transition-all active:scale-95 shadow-xs">
-                  +3 al azar (S/ 50)
-                </button>
-              </div>
-            </div>
+                </div>
+                <h4 class="font-heading font-extrabold text-lg text-navy">Smart TV de 32&quot;</h4>
+                <p class="mt-2 text-sm text-slate-600 flex-1">
+                  Premio mayor: televisor Smart TV de 32&quot; para disfrutar películas, series y tus apps favoritas.
+                </p>
+                <div class="mt-5 rounded-xl bg-gold-light border border-gold/40 px-3.5 py-3">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-gold-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-base text-navy mt-0.5">Carmen Segura</span>
+                </div>
+              </article>
+            </li>
 
-            <!-- Buscador rápido de número -->
-            <div class="relative w-full lg:w-72">
-              <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" />
-              </svg>
-              <input
-                id="ticketSearch"
-                type="text"
-                inputmode="numeric"
-                maxlength="4"
-                aria-label="Buscar número de ticket"
-                placeholder="Buscar ticket (ej. 045)..."
-                oninput="handleSearch(this.value)"
-                class="w-full pl-10 pr-9 py-2.5 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-turquoise/40 focus:border-turquoise transition-all"
-              />
-              <button id="clearSearchBtn" type="button" onclick="clearSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-navy p-1" aria-label="Limpiar búsqueda">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-              </button>
-            </div>
+            <!-- 2.do Premio -->
+            <li class="flex">
+              <article class="relative w-full bg-white rounded-2xl p-6 border border-slate-200/90 shadow-card flex flex-col">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="inline-flex items-center bg-navy text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
+                    2.do Premio
+                  </span>
+                  <span class="text-[11px] font-semibold text-slate-500">Para el Verano</span>
+                </div>
+                <div class="w-14 h-14 rounded-2xl bg-turquoise-light text-turquoise flex items-center justify-center mb-4">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 12c0-2.5 2-4.5 4.5-4.5S21 9.5 21 12s-2 4.5-4.5 4.5M12 12c0 2.5-2 4.5-4.5 4.5S3 14.5 3 12s2-4.5 4.5-4.5M12 12c-2.5 0-4.5-2-4.5-4.5S9.5 3 12 3s4.5 2 4.5 4.5M12 12c2.5 0 4.5 2 4.5 4.5S14.5 21 12 21s-4.5-2-4.5-4.5" />
+                    <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-lg text-navy">Ventilador</h4>
+                <p class="mt-2 text-sm text-slate-600 flex-1">
+                  Ideal para refrescar el hogar u oficina en esta temporada de verano.
+                </p>
+                <div class="mt-5 rounded-xl bg-ice border border-turquoise/25 px-3.5 py-3">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-base text-navy mt-0.5">Josselynd Gutierrez</span>
+                </div>
+              </article>
+            </li>
+
+            <!-- 3.er Premio -->
+            <li class="flex">
+              <article class="relative w-full bg-white rounded-2xl p-6 border border-slate-200/90 shadow-card flex flex-col">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="inline-flex items-center bg-navy text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
+                    3.er Premio
+                  </span>
+                  <span class="text-[11px] font-semibold text-gold-dark">Vale S/ 150</span>
+                </div>
+                <div class="w-14 h-14 rounded-2xl bg-gold-light text-gold-dark flex items-center justify-center mb-4">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 6v.75m0 3v.75m0 3v.75m0 3V18m-9-5.25h5.25M7.5 15h3M3.375 5.25c-.621 0-1.125.504-1.125 1.125v3.026a2.999 2.999 0 010 5.198v3.026c0 .621.504 1.125 1.125 1.125h17.25c.621 0 1.125-.504 1.125-1.125v-3.026a2.999 2.999 0 010-5.198V6.375c0-.621-.504-1.125-1.125-1.125H3.375z" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-lg text-navy">Vale de Consumo S/ 150</h4>
+                <p class="mt-2 text-sm text-slate-600 flex-1">
+                  Vale por S/ 150 en restaurante o supermercado a elegir por la ganadora.
+                </p>
+                <div class="mt-5 rounded-xl bg-ice border border-turquoise/25 px-3.5 py-3">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-base text-navy mt-0.5">Fernanda Castro Huaylinos</span>
+                </div>
+              </article>
+            </li>
+
+            <!-- 4.to Premio -->
+            <li class="flex">
+              <article class="relative w-full bg-white rounded-2xl p-6 border border-slate-200/90 shadow-card flex flex-col">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="inline-flex items-center bg-navy text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
+                    4.to Premio
+                  </span>
+                  <span class="text-[11px] font-semibold text-slate-500">Especial Fiestas</span>
+                </div>
+                <div class="w-14 h-14 rounded-2xl bg-turquoise-light text-turquoise flex items-center justify-center mb-4">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-lg text-navy">Canasta Navideña</h4>
+                <p class="mt-2 text-sm text-slate-600 flex-1">
+                  Surtida con panetón, espumante, chocolates y productos seleccionados para fiestas.
+                </p>
+                <div class="mt-5 rounded-xl bg-ice border border-turquoise/25 px-3.5 py-3">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-base text-navy mt-0.5">Erika San Miguel</span>
+                </div>
+              </article>
+            </li>
+
+            <!-- 5.to Premio -->
+            <li class="flex">
+              <article class="relative w-full bg-white rounded-2xl p-6 border-2 border-turquoise/40 shadow-card flex flex-col">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="inline-flex items-center bg-turquoise text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
+                    5.to Premio
+                  </span>
+                  <span class="text-[11px] font-semibold text-turquoise-dark">Kit 5 en 1</span>
+                </div>
+                <div class="w-14 h-14 rounded-2xl bg-turquoise-light text-turquoise flex items-center justify-center mb-4">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-lg text-navy">Kit de Periféricos Gamer</h4>
+                <p class="mt-2 text-sm text-slate-600 flex-1">
+                  Incluye: <strong>cámara web 2K + mouse gamer + parlante + audífono + mouse pad</strong>.
+                </p>
+                <div class="mt-5 rounded-xl bg-ice border border-turquoise/25 px-3.5 py-3">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-base text-navy mt-0.5">José Mejía Marcacuzco</span>
+                </div>
+              </article>
+            </li>
+
+            <!-- 6.to Premio -->
+            <li class="flex">
+              <article class="relative w-full bg-white rounded-2xl p-6 border-2 border-turquoise/40 shadow-card flex flex-col">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="inline-flex items-center bg-turquoise text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
+                    6.to Premio
+                  </span>
+                  <span class="text-[11px] font-semibold text-turquoise-dark">Kit 5 en 1</span>
+                </div>
+                <div class="w-14 h-14 rounded-2xl bg-turquoise-light text-turquoise flex items-center justify-center mb-4">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-lg text-navy">Kit de Periféricos Gamer</h4>
+                <p class="mt-2 text-sm text-slate-600 flex-1">
+                  Incluye: <strong>cámara web 2K + mouse gamer + parlante + audífono + mouse pad</strong>.
+                </p>
+                <div class="mt-5 rounded-xl bg-ice border border-turquoise/25 px-3.5 py-3">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-base text-navy mt-0.5">Edith Contreras Huamani</span>
+                </div>
+              </article>
+            </li>
+
+            <!-- 7.mo Premio -->
+            <li class="flex">
+              <article class="relative w-full bg-white rounded-2xl p-6 border border-slate-200/90 shadow-card flex flex-col">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="inline-flex items-center bg-turquoise text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
+                    7.mo Premio
+                  </span>
+                  <span class="text-[11px] font-semibold text-slate-500">Audio Portátil</span>
+                </div>
+                <div class="w-14 h-14 rounded-2xl bg-ice text-navy flex items-center justify-center mb-4">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-lg text-navy">Parlante Bluetooth</h4>
+                <p class="mt-2 text-sm text-slate-600 flex-1">
+                  Parlante inalámbrico portátil con gran sonido para llevar música a donde vayas.
+                </p>
+                <div class="mt-5 rounded-xl bg-ice border border-turquoise/25 px-3.5 py-3">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-base text-navy mt-0.5">Marcela Apumayta</span>
+                </div>
+              </article>
+            </li>
+
+            <!-- 8.vo Premio -->
+            <li class="flex">
+              <article class="relative w-full bg-white rounded-2xl p-6 border border-slate-200/90 shadow-card flex flex-col">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="inline-flex items-center bg-turquoise text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
+                    8.vo Premio
+                  </span>
+                  <span class="text-[11px] font-semibold text-slate-500">Audio Portátil</span>
+                </div>
+                <div class="w-14 h-14 rounded-2xl bg-ice text-navy flex items-center justify-center mb-4">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-lg text-navy">Parlante Bluetooth</h4>
+                <p class="mt-2 text-sm text-slate-600 flex-1">
+                  Parlante inalámbrico portátil con gran sonido para llevar música a donde vayas.
+                </p>
+                <div class="mt-5 rounded-xl bg-ice border border-turquoise/25 px-3.5 py-3">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-base text-navy mt-0.5">William Guillén Mancha</span>
+                </div>
+              </article>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Premios Adicionales — Yape de S/ 20 (9.no al 13.º Premio) -->
+        <div class="mt-12">
+          <div class="flex flex-wrap items-center justify-center sm:justify-between gap-2 mb-5">
+            <h3 class="font-heading font-extrabold text-xl sm:text-2xl text-navy text-center sm:text-left">
+              Premios Adicionales — Yape de S/ 20
+            </h3>
+            <span class="inline-flex items-center bg-turquoise-light text-turquoise-dark font-heading font-bold text-xs uppercase tracking-wider px-3 py-1 rounded-full border border-turquoise/30">
+              5 premios extra
+            </span>
           </div>
 
-          <!-- Selector de bloques (001-100 ... 901-1000) con botones izq/der + Leyenda -->
-          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 py-4">
-            <div class="flex items-center gap-1.5 min-w-0 flex-1">
-              <button
-                id="blockScrollLeftBtn"
-                type="button"
-                onclick="scrollBlockTabs(-1)"
-                aria-label="Ver bloques anteriores"
-                class="shrink-0 w-8 h-8 rounded-xl bg-white border border-slate-200 text-navy hover:border-turquoise hover:text-turquoise disabled:opacity-35 disabled:cursor-not-allowed flex items-center justify-center shadow-xs transition-all active:scale-95"
-              >
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
-                </svg>
-              </button>
+          <ol start="9" role="list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            <!-- 9.no Premio -->
+            <li class="flex">
+              <article class="w-full bg-white rounded-2xl p-5 border border-slate-200/90 shadow-card flex flex-col">
+                <span class="self-start inline-flex items-center bg-slate-700 text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full mb-4">
+                  9.no Premio
+                </span>
+                <div class="w-12 h-12 rounded-2xl bg-gold-light text-gold-dark flex items-center justify-center mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-base text-navy flex-1">Yape de S/ 20</h4>
+                <div class="mt-4 rounded-xl bg-ice border border-turquoise/25 px-3 py-2.5">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-sm text-navy mt-0.5">Juber Rime Quero</span>
+                </div>
+              </article>
+            </li>
 
-              <div id="blockTabs" class="relative flex items-center gap-1.5 overflow-x-auto no-scrollbar scroll-smooth min-w-0 flex-1 py-0.5" role="tablist" aria-label="Bloques de tickets">
-                <!-- Generado dinámicamente por JS -->
-              </div>
+            <!-- 10.mo Premio -->
+            <li class="flex">
+              <article class="w-full bg-white rounded-2xl p-5 border border-slate-200/90 shadow-card flex flex-col">
+                <span class="self-start inline-flex items-center bg-slate-700 text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full mb-4">
+                  10.mo Premio
+                </span>
+                <div class="w-12 h-12 rounded-2xl bg-gold-light text-gold-dark flex items-center justify-center mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-base text-navy flex-1">Yape de S/ 20</h4>
+                <div class="mt-4 rounded-xl bg-ice border border-turquoise/25 px-3 py-2.5">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-sm text-navy mt-0.5">Marco Molina Chavez</span>
+                </div>
+              </article>
+            </li>
 
-              <button
-                id="blockScrollRightBtn"
-                type="button"
-                onclick="scrollBlockTabs(1)"
-                aria-label="Ver bloques siguientes"
-                class="shrink-0 w-8 h-8 rounded-xl bg-white border border-slate-200 text-navy hover:border-turquoise hover:text-turquoise disabled:opacity-35 disabled:cursor-not-allowed flex items-center justify-center shadow-xs transition-all active:scale-95"
-              >
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
-                </svg>
-              </button>
-            </div>
+            <!-- 11.º Premio -->
+            <li class="flex">
+              <article class="w-full bg-white rounded-2xl p-5 border border-slate-200/90 shadow-card flex flex-col">
+                <span class="self-start inline-flex items-center bg-slate-700 text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full mb-4">
+                  11.º Premio
+                </span>
+                <div class="w-12 h-12 rounded-2xl bg-gold-light text-gold-dark flex items-center justify-center mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-base text-navy flex-1">Yape de S/ 20</h4>
+                <div class="mt-4 rounded-xl bg-ice border border-turquoise/25 px-3 py-2.5">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-sm text-navy mt-0.5">José Mejía Marcacuzco</span>
+                </div>
+              </article>
+            </li>
 
-            <!-- Leyenda de estados + botón actualizar -->
-            <div class="flex flex-wrap items-center gap-3.5 text-xs font-medium text-slate-600 shrink-0">
-              <span class="inline-flex items-center gap-1.5">
-                <span class="w-3.5 h-3.5 rounded bg-white border border-slate-300"></span> Disponible
-              </span>
-              <span class="inline-flex items-center gap-1.5">
-                <span class="w-3.5 h-3.5 rounded bg-turquoise border border-turquoise"></span> Seleccionado
-              </span>
-              <span class="inline-flex items-center gap-1.5">
-                <span class="w-3.5 h-3.5 rounded bg-slate-200 border border-slate-300"></span> Vendido
-              </span>
-              <button id="refreshSheetBtn" type="button" onclick="syncFromGoogleSheet(true)" class="hidden inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-navy hover:border-turquoise hover:text-turquoise font-bold transition-colors" title="Actualizar disponibilidad en vivo">
-                <span id="syncStatusDot" class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>
-                <svg id="refreshSheetIcon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
-                </svg>
-                <span>Actualizar</span>
-              </button>
-            </div>
-          </div>
+            <!-- 12.º Premio -->
+            <li class="flex">
+              <article class="w-full bg-white rounded-2xl p-5 border border-slate-200/90 shadow-card flex flex-col">
+                <span class="self-start inline-flex items-center bg-slate-700 text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full mb-4">
+                  12.º Premio
+                </span>
+                <div class="w-12 h-12 rounded-2xl bg-gold-light text-gold-dark flex items-center justify-center mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-base text-navy flex-1">Yape de S/ 20</h4>
+                <div class="mt-4 rounded-xl bg-ice border border-turquoise/25 px-3 py-2.5">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-sm text-navy mt-0.5">Rosanita Tunjar Tafur</span>
+                </div>
+              </article>
+            </li>
 
-          <!-- Resultado de búsqueda rápida (si aplica) -->
-          <div id="searchStatusBanner" class="hidden mb-4 p-3.5 rounded-2xl bg-white border border-turquoise/40 flex flex-wrap items-center justify-between gap-2 text-sm">
-            <span id="searchStatusText" class="text-slate-700 font-medium"></span>
-            <button type="button" onclick="clearSearch()" class="text-xs font-bold text-turquoise hover:underline">Ver bloque completo</button>
-          </div>
-
-          <!-- Grilla de tickets -->
-          <div id="ticketGrid" class="grid grid-cols-5 sm:grid-cols-10 gap-2 sm:gap-2.5">
-            <!-- Generado dinámicamente por JS -->
-          </div>
-
-          <!-- Resumen inline del carrito -->
-          <div id="inlineCartSummary" class="mt-6 bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Tu selección actual</p>
-              <p id="inlineSelectedText" class="text-sm sm:text-base font-semibold text-navy mt-0.5">
-                Aún no has seleccionado ningún número.
-              </p>
-            </div>
-            <div class="flex items-center gap-2.5">
-              <button id="inlineClearBtn" type="button" onclick="clearSelection()" class="hidden px-3.5 py-2.5 rounded-xl text-xs font-bold text-slate-500 hover:text-navy hover:bg-ice transition-colors">
-                Limpiar
-              </button>
-              <button id="inlineReserveBtn" type="button" onclick="openBookingModal()" disabled class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-turquoise disabled:bg-slate-300 disabled:cursor-not-allowed hover:bg-turquoise-dark text-white font-heading font-bold text-sm px-5 py-3 rounded-xl shadow-sm transition-all">
-                <span>Reservar por WhatsApp</span>
-              </button>
-            </div>
-          </div>
-
+            <!-- 13.º Premio -->
+            <li class="flex">
+              <article class="w-full bg-white rounded-2xl p-5 border border-slate-200/90 shadow-card flex flex-col">
+                <span class="self-start inline-flex items-center bg-slate-700 text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full mb-4">
+                  13.º Premio
+                </span>
+                <div class="w-12 h-12 rounded-2xl bg-gold-light text-gold-dark flex items-center justify-center mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
+                  </svg>
+                </div>
+                <h4 class="font-heading font-extrabold text-base text-navy flex-1">Yape de S/ 20</h4>
+                <div class="mt-4 rounded-xl bg-ice border border-turquoise/25 px-3 py-2.5">
+                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
+                  <span class="block font-heading font-extrabold text-sm text-navy mt-0.5">Katherine Fernandez</span>
+                </div>
+              </article>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
 
     <!-- ===================================================================== -->
-    <!-- 5. CÓMO PARTICIPAR (3 PASOS CLAROS)                                   -->
+    <!-- 4. SECCIÓN ETAPA DE ENTREGA DE PREMIOS                                -->
     <!-- ===================================================================== -->
-    <section id="como-participar" class="py-14 sm:py-20 bg-ice/70 border-y border-slate-200/70">
+    <section id="entrega-premios" class="py-14 sm:py-20 bg-white">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <span class="text-xs font-heading font-bold uppercase tracking-widest text-turquoise">Rápido y 100% digital</span>
-          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy mt-1">¿Cómo Participar?</h2>
-          <p class="mt-2 text-slate-600 text-sm sm:text-base">
-            Participa desde cualquier lugar en menos de 2 minutos.
+          <span class="inline-block text-xs font-heading font-bold uppercase tracking-widest text-turquoise bg-turquoise-light border border-turquoise/20 px-3.5 py-1 rounded-full mb-3">
+            Etapa Actual
+          </span>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy">Entrega de Premios</h2>
+          <p class="mt-2.5 text-slate-600 text-sm sm:text-base">
+            El sorteo finalizó y ya estamos coordinando la entrega con todos los ganadores.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <ol role="list" class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <!-- Paso 1 -->
-          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-card relative">
-            <div class="w-11 h-11 rounded-2xl bg-navy text-white font-heading font-black text-lg flex items-center justify-center mb-5 shadow-sm">
+          <li class="bg-ice/60 rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-card">
+            <div class="w-11 h-11 rounded-2xl bg-navy text-white font-heading font-black text-lg flex items-center justify-center mb-5 shadow-sm" aria-hidden="true">
               1
             </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Elige tu número en la grilla</h3>
+            <h3 class="font-heading font-extrabold text-lg text-navy">Contacto y validación</h3>
             <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-              Selecciona tus números disponibles favoritos en el tablero interactivo de arriba (o usa <strong>+1 al azar</strong>) y presiona <strong>"Reservar por WhatsApp"</strong>.
+              Nos comunicamos vía WhatsApp o llamada con cada ganador, o puedes escribirnos directamente para agilizar la coordinación.
             </p>
-          </div>
+          </li>
 
           <!-- Paso 2 -->
-          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-card relative">
-            <div class="w-11 h-11 rounded-2xl bg-turquoise text-white font-heading font-black text-lg flex items-center justify-center mb-5 shadow-sm">
+          <li class="bg-ice/60 rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-card">
+            <div class="w-11 h-11 rounded-2xl bg-turquoise text-white font-heading font-black text-lg flex items-center justify-center mb-5 shadow-sm" aria-hidden="true">
               2
             </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Yapea o Plinea el monto</h3>
+            <h3 class="font-heading font-extrabold text-lg text-navy">Premios físicos (1.er al 8.vo premio)</h3>
             <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-              Realiza el pago de <strong id="stepPriceText" class="text-navy">S/ 20 por ticket</strong> (o aprovecha la promo de <strong class="text-gold-dark">3 tickets por S/ 50</strong>) al número de Yape o Plin indicado en el resumen.
+              Coordinamos la entrega directa en Lima o el envío seguro a provincia según tu ubicación.
+            </p>
+          </li>
+
+          <!-- Paso 3 -->
+          <li class="bg-ice/60 rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-card">
+            <div class="w-11 h-11 rounded-2xl bg-gold text-white font-heading font-black text-lg flex items-center justify-center mb-5 shadow-sm" aria-hidden="true">
+              3
+            </div>
+            <h3 class="font-heading font-extrabold text-lg text-navy">Premios Yape de S/ 20 (9.no al 13.º premio)</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Confirmado tu número de Yape por WhatsApp, transferimos el premio de inmediato y te enviamos la constancia.
+            </p>
+          </li>
+        </ol>
+
+        <!-- Tarjeta de Coordinación Directa por WhatsApp -->
+        <div class="mt-8 bg-gold-light/70 rounded-3xl p-6 sm:p-8 border-2 border-gold/40 shadow-card flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="space-y-1.5 text-center lg:text-left">
+            <p class="text-xs font-heading font-bold uppercase tracking-wider text-gold-dark">
+              Coordinación Directa con el Organizador
+            </p>
+            <h3 class="font-heading font-extrabold text-xl sm:text-2xl text-navy">
+              Adders Mark Molina Huamani
+            </h3>
+            <p class="text-sm sm:text-base text-slate-700">
+              Celular / WhatsApp: <strong class="font-heading font-extrabold text-navy tracking-wide">927 000 936</strong>
+            </p>
+            <p class="text-xs text-slate-600 pt-1">
+              Nota: La venta de tickets cerró el sábado 26 de diciembre de 2026 al concluir el sorteo.
             </p>
           </div>
 
-          <!-- Paso 3 -->
-          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-card relative">
-            <div class="w-11 h-11 rounded-2xl bg-gold text-white font-heading font-black text-lg flex items-center justify-center mb-5 shadow-sm">
-              3
-            </div>
-            <h3 class="font-heading font-extrabold text-lg text-navy">Envía tu captura por WhatsApp</h3>
-            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-              Compártenos el comprobante y tu nombre completo para confirmar tus números y publicarlos en la <strong>lista pública de participantes</strong>.
-            </p>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 shrink-0">
+            <a
+              href="https://wa.me/51927000936?text=Hola%20Adders%2C%20me%20comunico%20para%20coordinar%20la%20entrega%20de%20mi%20premio%20del%20Gran%20Sorteo%20Solidario%20Pro-Operaci%C3%B3n%20de%20Rodilla."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1FB858] text-white font-heading font-bold text-sm px-6 py-3.5 rounded-2xl shadow-md transition-all active:scale-95"
+            >
+              <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 005.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.86 9.86 0 01-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.83 9.83 0 01-1.52-5.26c0-5.44 4.43-9.87 9.89-9.87 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 012.89 6.98c0 5.44-4.43 9.87-9.87 9.87zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+              <span>Coordinar entrega por WhatsApp</span>
+            </a>
+
+            <button
+              type="button"
+              data-action="copy-phone"
+              class="inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-light text-white font-heading font-bold text-sm px-5 py-3.5 rounded-2xl shadow-sm transition-all active:scale-95"
+            >
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span>Copiar número</span>
+            </button>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ===================================================================== -->
-    <!-- 6. TRANSPARENCIA DE LA CAUSA ("¿POR QUÉ ESTE SORTEO?")                -->
+    <!-- 5. TRANSPARENCIA DE LA CAUSA ("¿POR QUÉ ESTE SORTEO?")                -->
     <!-- ===================================================================== -->
-    <section id="transparencia" class="py-14 sm:py-20 bg-white">
+    <section id="transparencia" class="py-14 sm:py-20 bg-ice/70 border-y border-slate-200/70">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-8">
-          <span class="text-xs font-heading font-bold uppercase tracking-widest text-turquoise">Claridad total con quienes apoyan</span>
-          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy mt-1">¿Por qué este sorteo?</h2>
+          <span class="text-xs font-heading font-bold uppercase tracking-widest text-turquoise">Claridad total con quienes apoyaron</span>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy mt-1">¿Por qué se realizó este sorteo?</h2>
           <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
-            Tras un accidente de rodilla sufrido el 15 de agosto de 2026, necesito una artroscopia para reparar una <strong>rotura de menisco en asa de cubo</strong> y una <strong>lesión de cartílago (4×4 mm)</strong>. Aunque mi seguro cubre gran parte de la cirugía, el costo de los implantes médicos y gastos asociados genera un saldo pendiente que buscamos cubrir con este sorteo solidario.
+            Tras un accidente de rodilla sufrido el 15 de agosto de 2026, necesito una artroscopia para reparar una <strong>rotura de menisco en asa de cubo</strong> y una <strong>lesión de cartílago (4×4 mm)</strong>. Aunque mi seguro cubre gran parte de la cirugía, el costo de los implantes médicos y gastos asociados generó un saldo pendiente que pudimos afrontar gracias al respaldo de cada persona que se sumó a esta causa solidaria.
           </p>
         </div>
 
-        <!-- Nota de confianza -->
+        <!-- Nota de confianza y transparencia -->
         <div class="bg-navy text-white rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left shadow-soft">
           <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 text-gold">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
@@ -709,83 +713,84 @@
             </svg>
           </div>
           <p class="text-sm text-slate-100 leading-relaxed">
-            <strong class="text-gold">Compromiso de transparencia:</strong> El 100% de lo recaudado en este sorteo se destina directamente a amortizar el saldo de la operación de rodilla y la recuperación. Todos los tickets confirmados se publicarán antes del sorteo en vivo.
+            <strong class="text-gold">Compromiso de transparencia:</strong> El 100% de lo recaudado en este sorteo se destina directamente a cubrir el saldo de la operación de rodilla y mi recuperación. El sorteo se realizó en vivo con total transparencia y la repetición completa sigue disponible en mi Facebook: <strong class="text-white">Adders Mark Molina Huamani</strong>.
           </p>
         </div>
       </div>
     </section>
 
     <!-- ===================================================================== -->
-    <!-- 7. PREGUNTAS FRECUENTES (FAQ)                                         -->
+    <!-- 6. PREGUNTAS FRECUENTES (FAQ POST-SORTEO)                             -->
     <!-- ===================================================================== -->
-    <section id="faq" class="py-14 sm:py-20 bg-ice/70 border-t border-slate-200/70">
+    <section id="faq" aria-labelledby="faqHeading" class="py-14 sm:py-20 bg-white">
       <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-10">
           <span class="text-xs font-heading font-bold uppercase tracking-widest text-turquoise">Resolvemos tus dudas</span>
-          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy mt-1">Preguntas Frecuentes</h2>
+          <h2 id="faqHeading" class="font-heading font-extrabold text-3xl sm:text-4xl text-navy mt-1">Preguntas Frecuentes</h2>
         </div>
 
         <div class="space-y-3">
-          <details class="group bg-white rounded-2xl border border-slate-200/90 shadow-xs">
+          <details name="faq" class="group bg-white rounded-2xl border border-slate-200/90 shadow-xs">
             <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer font-heading font-bold text-navy text-sm sm:text-base">
-              <span>¿Cómo confirmo que mis números quedaron registrados?</span>
+              <span>¿Dónde puedo ver la repetición del sorteo?</span>
               <svg class="faq-chevron w-5 h-5 text-turquoise shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
             </summary>
             <div class="px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-              Una vez que realices tu Yape o Plin y envíes la captura por WhatsApp junto con tu nombre completo, te responderemos confirmando tus números y los marcaremos como vendidos en el tablero y en la lista pública previa al sorteo.
+              La grabación completa de la transmisión en vivo realizada el sábado 26 de diciembre de 2026 está disponible en mi perfil de Facebook: <strong class="text-navy">Adders Mark Molina Huamani</strong>. También puedes abrirla directamente desde este
+              <a href="https://www.facebook.com/share/v/19DJcS2gME/" target="_blank" rel="noopener noreferrer" class="text-turquoise-dark font-semibold underline underline-offset-2 hover:text-navy">enlace a la repetición en Facebook</a>.
             </div>
           </details>
 
-          <details class="group bg-white rounded-2xl border border-slate-200/90 shadow-xs">
+          <details name="faq" class="group bg-white rounded-2xl border border-slate-200/90 shadow-xs">
             <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer font-heading font-bold text-navy text-sm sm:text-base">
-              <span>¿Cómo y dónde se transmitirá el sorteo?</span>
+              <span>¿Cómo recibo mi premio si aparezco en la lista de ganadores?</span>
               <svg class="faq-chevron w-5 h-5 text-turquoise shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
             </summary>
             <div class="px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-              El sorteo se transmitirá completamente en vivo el sábado 26 de diciembre de 2026 a las 8:00 p. m. (hora de Lima). Compartiremos el enlace de transmisión y la lista consolidada de participantes por WhatsApp y redes antes del inicio.
+              Nos comunicaremos contigo vía WhatsApp o llamada, o puedes escribirme directamente al <strong class="text-navy">927 000 936</strong> para coordinar la entrega directa en Lima o el envío a provincia.
             </div>
           </details>
 
-          <details class="group bg-white rounded-2xl border border-slate-200/90 shadow-xs">
+          <details name="faq" class="group bg-white rounded-2xl border border-slate-200/90 shadow-xs">
             <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer font-heading font-bold text-navy text-sm sm:text-base">
-              <span>¿Puedo comprar más de un ticket?</span>
+              <span>¿Cómo se entregan los premios de Yape de S/ 20?</span>
               <svg class="faq-chevron w-5 h-5 text-turquoise shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
             </summary>
             <div class="px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-              ¡Sí! Cada ticket cuesta <strong>S/ 20</strong>, y además tienes la promoción de <strong>3 tickets por S/ 50</strong> (ahorras S/ 10 en cada pack de 3). El descuento se aplica automáticamente al seleccionar tus números.
+              Apenas confirmes tu número de Yape por WhatsApp (927 000 936), realizamos la transferencia directa de S/ 20 y te enviamos la constancia de operación.
             </div>
           </details>
 
-          <details class="group bg-white rounded-2xl border border-slate-200/90 shadow-xs">
+          <details name="faq" class="group bg-white rounded-2xl border border-slate-200/90 shadow-xs">
             <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer font-heading font-bold text-navy text-sm sm:text-base">
-              <span>¿Cómo se entregan los premios si gano?</span>
+              <span>¿Todavía se pueden comprar tickets?</span>
               <svg class="faq-chevron w-5 h-5 text-turquoise shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
             </summary>
             <div class="px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-              Nos comunicaremos inmediatamente con los ganadores vía WhatsApp o llamada para coordinar la entrega directa en Lima o el envío a provincia.
+              No. La venta de tickets y el sorteo concluyeron el sábado 26 de diciembre de 2026. ¡De corazón, gracias a todas las personas que participaron, compartieron y me enviaron sus buenos deseos!
             </div>
           </details>
         </div>
 
-        <!-- CTA Compartir -->
-        <div class="mt-8 bg-white rounded-2xl p-5 sm:p-6 border border-turquoise/30 shadow-card flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        <!-- CTA Compartir resultados -->
+        <div class="mt-8 bg-ice rounded-2xl p-5 sm:p-6 border border-turquoise/30 shadow-card flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div>
-            <p class="font-heading font-extrabold text-navy text-base">¿Quieres ayudar aún más?</p>
-            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Comparte este enlace con tus amigos, familia o grupos de WhatsApp.</p>
+            <p class="font-heading font-extrabold text-navy text-base">Comparte los resultados oficiales</p>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Ayúdanos a difundir la lista de ganadores y el enlace de repetición con los participantes.</p>
           </div>
-          <button type="button" onclick="shareRaffle()" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-heading font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-sm transition-all active:scale-95 shrink-0">
+          <button type="button" data-action="share" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-heading font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-sm transition-all active:scale-95 shrink-0">
             <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z" />
             </svg>
-            <span>Compartir Sorteo</span>
+            <span>Compartir Resultados</span>
           </button>
         </div>
       </div>
@@ -793,154 +798,35 @@
   </main>
 
   <!-- ===================================================================== -->
-  <!-- 8. FOOTER                                                             -->
+  <!-- 7. FOOTER                                                             -->
   <!-- ===================================================================== -->
-  <footer class="bg-navy-dark text-slate-300 py-10 pb-28 sm:pb-12">
+  <footer class="bg-navy-dark text-slate-300 py-10 sm:py-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
       <div>
         <p class="font-heading font-extrabold text-white text-lg">Gran Sorteo Solidario — Pro-Operación de Rodilla</p>
-        <p id="footerEventDate" class="text-sm text-turquoise-light mt-1">
-          Sorteo transmitido en vivo para total transparencia • Sábado 26 de diciembre de 2026, 8:00 p. m.
+        <p class="text-sm text-turquoise-light mt-1">
+          Sorteo realizado el sábado 26 de diciembre de 2026 • Repetición en Facebook: Adders Mark Molina Huamani
         </p>
       </div>
       <div class="flex flex-wrap items-center justify-center gap-3">
-        <a href="#tickets" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors">
-          Elegir Tickets
+        <a href="#ganadores" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors">
+          Ver Ganadores
         </a>
-        <button type="button" onclick="shareRaffle()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors">
+        <a href="https://www.facebook.com/share/v/19DJcS2gME/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-[#1877F2] hover:bg-[#166FE5] text-white text-xs font-bold transition-colors">
+          Repetición en Facebook
+        </a>
+        <button type="button" data-action="share" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors">
           Compartir
         </button>
-        <button type="button" onclick="openBookingModal(true)" class="px-4 py-2 rounded-xl bg-turquoise hover:bg-turquoise-dark text-white text-xs font-bold transition-colors">
-          Contacto WhatsApp
-        </button>
+        <a href="https://wa.me/51927000936?text=Hola%20Adders%2C%20me%20comunico%20para%20coordinar%20la%20entrega%20de%20mi%20premio%20del%20Gran%20Sorteo%20Solidario%20Pro-Operaci%C3%B3n%20de%20Rodilla." target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-turquoise hover:bg-turquoise-dark text-white text-xs font-bold transition-colors">
+          Coordinar por WhatsApp
+        </a>
       </div>
     </div>
   </footer>
 
   <!-- ===================================================================== -->
-  <!-- BARRA FLOTANTE INFERIOR (CARRITO RÁPIDO AL SELECCIONAR TICKETS)       -->
-  <!-- ===================================================================== -->
-  <div id="floatingCartBar" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[94%] max-w-2xl bg-navy text-white rounded-2xl p-3.5 sm:px-5 sm:py-4 shadow-2xl border border-gold/50 hidden transition-all">
-    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-      <div class="min-w-0">
-        <div class="flex items-center gap-2">
-          <span id="floatingCountBadge" class="bg-gold text-navy font-heading font-black text-xs px-2.5 py-0.5 rounded-full">0</span>
-          <span class="font-heading font-bold text-sm truncate" id="floatingSummaryText">0 tickets seleccionados</span>
-        </div>
-        <p id="floatingNumbersList" class="text-xs text-turquoise-light truncate mt-0.5"></p>
-      </div>
-      <div class="flex items-center justify-between sm:justify-end gap-3 shrink-0">
-        <div class="text-left sm:text-right">
-          <span class="block text-[10px] uppercase tracking-wider text-slate-300">Total a pagar</span>
-          <span id="floatingTotalAmount" class="font-heading font-black text-lg text-gold">S/ 0</span>
-        </div>
-        <button type="button" onclick="openBookingModal()" class="bg-turquoise hover:bg-turquoise-dark text-white font-heading font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md transition-all active:scale-95">
-          Reservar por WhatsApp
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===================================================================== -->
-  <!-- MODAL NATIVO DE PAGO Y CONFIRMACIÓN POR WHATSAPP (YAPE / PLIN)        -->
-  <!-- ===================================================================== -->
-  <dialog id="bookingModal" aria-labelledby="bookingModalTitle" class="p-0 m-auto bg-transparent max-w-lg w-[calc(100%-2rem)] overflow-visible">
-    <div class="bg-white rounded-3xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200 p-5 sm:p-7 relative text-left">
-      <!-- Botón cerrar -->
-      <button type="button" onclick="closeBookingModal()" aria-label="Cerrar ventana" class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-navy hover:bg-ice transition-colors">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
-
-      <div class="pr-8">
-        <span class="inline-block text-[11px] font-heading font-bold uppercase tracking-wider text-turquoise bg-turquoise-light px-3 py-1 rounded-full">
-          Confirmación de Reserva
-        </span>
-        <h3 id="bookingModalTitle" class="font-heading font-extrabold text-xl sm:text-2xl text-navy mt-2">Completa tu participación</h3>
-      </div>
-
-      <!-- Resumen de números y monto -->
-      <div class="mt-4 bg-ice rounded-2xl p-4 border border-slate-200">
-        <div class="flex items-center justify-between text-sm">
-          <span class="text-slate-600 font-medium">Tickets seleccionados:</span>
-          <span id="modalTicketCount" class="font-bold text-navy">0</span>
-        </div>
-        <p id="modalTicketNumbers" class="text-xs font-bold text-turquoise mt-1 break-words"></p>
-        <div class="mt-3 pt-3 border-t border-slate-200 flex items-center justify-between gap-2">
-          <div>
-            <span class="text-sm font-bold text-navy block">Monto total a Yapear / Plinear:</span>
-            <span id="modalPromoBadge" class="hidden text-xs font-bold text-emerald-700"></span>
-          </div>
-          <div class="text-right">
-            <span id="modalRegularAmount" class="hidden text-xs text-slate-400 line-through block"></span>
-            <span id="modalTotalAmount" class="font-heading font-black text-2xl text-navy">S/ 0</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Datos de pago Yape / Plin con botón de copiado -->
-      <div class="mt-4 bg-gold-light/60 rounded-2xl p-4 border border-gold/40">
-        <p class="text-xs font-heading font-bold uppercase tracking-wider text-gold-dark mb-1.5">
-          Paso 1: Realiza tu Yape o Plin
-        </p>
-        <div class="flex items-center justify-between gap-2 bg-white rounded-xl p-3 border border-gold/30">
-          <div>
-            <p class="font-heading font-black text-lg text-navy tracking-wide" id="yapeNumberDisplay">927 000 936</p>
-            <p class="text-xs text-slate-500">Titular: <strong id="organizerNameDisplay">Adders Mark Molina Huamani</strong></p>
-          </div>
-          <button type="button" onclick="copyYapeNumber()" class="inline-flex items-center gap-1.5 bg-navy hover:bg-navy-light text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors shrink-0">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-            </svg>
-            Copiar
-          </button>
-        </div>
-      </div>
-
-      <!-- Nombre del participante para personalizar el mensaje -->
-      <div class="mt-4">
-        <label for="buyerNameInput" class="block text-xs font-bold text-navy uppercase tracking-wider mb-1.5">
-          Paso 2: Tu nombre para el registro (opcional)
-        </label>
-        <input
-          id="buyerNameInput"
-          type="text"
-          autocomplete="name"
-          placeholder="Ej. Carlos Pérez"
-          oninput="updateWhatsAppPreview()"
-          class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-turquoise/40 focus:border-turquoise"
-        />
-      </div>
-
-      <!-- Vista previa del mensaje de WhatsApp -->
-      <div class="mt-4">
-        <div class="flex items-center justify-between mb-1.5">
-          <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Vista previa del mensaje</span>
-          <button type="button" onclick="copyWhatsAppMessage()" class="text-xs font-bold text-turquoise hover:underline">
-            Copiar texto
-          </button>
-        </div>
-        <div id="waMessagePreview" class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs text-slate-700 whitespace-pre-line leading-relaxed"></div>
-      </div>
-
-      <!-- Botón final de WhatsApp -->
-      <div class="mt-5 flex flex-col sm:flex-row gap-2.5">
-        <a id="waDirectLink" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1FB858] text-white font-heading font-bold text-sm px-5 py-3.5 rounded-xl shadow-md transition-all">
-          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 005.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.86 9.86 0 01-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.83 9.83 0 01-1.52-5.26c0-5.44 4.43-9.87 9.89-9.87 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 012.89 6.98c0 5.44-4.43 9.87-9.87 9.87zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
-          </svg>
-          <span>Enviar reserva por WhatsApp</span>
-        </a>
-        <button type="button" onclick="closeBookingModal()" class="px-4 py-3 rounded-xl bg-ice hover:bg-slate-200 text-slate-700 font-bold text-sm transition-colors">
-          Cerrar
-        </button>
-      </div>
-    </div>
-  </dialog>
-
-  <!-- ===================================================================== -->
-  <!-- NOTIFICACIÓN TOAST ACCESIBLE (SIN ALERTAS NATIVAS)                    -->
+  <!-- NOTIFICACIÓN TOAST ACCESIBLE                                          -->
   <!-- ===================================================================== -->
   <div id="toastNotification" role="status" aria-live="polite" class="fixed top-20 right-4 z-50 hidden bg-navy text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-xl border border-turquoise/40 flex items-center gap-2">
     <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
@@ -950,750 +836,25 @@
   </div>
 
   <!-- ===================================================================== -->
-  <!-- LÓGICA JAVASCRIPT COMPLETA                                            -->
+  <!-- LÓGICA JAVASCRIPT (INTERACCIONES POST-SORTEO)                         -->
   <!-- ===================================================================== -->
   <script>
-    // =========================================================================
-    // CONFIGURACIÓN CENTRALIZADA DEL SORTEO (EDITA AQUÍ TUS DATOS REALES)
-    // =========================================================================
-    const RAFFLE_CONFIG = {
-      organizerName: 'Adders Mark Molina Huamani',
-      yapePhone: '927000936',                         // 9 dígitos (Perú) sin espacios
-      whatsappPhone: '51927000936',                   // Código de país 51 + 9 dígitos
-      totalTickets: 1000,                             // Total de números en el tablero (001 a 1000)
-      ticketPrice: 20,                                // Precio unitario: S/ 20
-      promoBundleQty: 3,                              // Promoción: 3 tickets
-      promoBundlePrice: 50,                           // por S/ 50 (ahorro de S/ 10 c/pack)
-      maxTicketsPerOrder: 30,                         // Tope por pedido para evitar mensajes saturados
-      targetDateISO: '2026-12-26T20:00:00-05:00',     // Fecha y hora Lima (UTC-5)
-      eventDateShort: 'Sábado 26 de Dic. 2026 • 8:00 p. m. (Hora Lima)',
-      eventDateFooter: 'Sorteo transmitido en vivo para total transparencia • Sábado 26 de diciembre de 2026, 8:00 p. m.',
-      // Enlace de tu Google Sheet de control de tickets (se sincroniza en tiempo real)
-      googleSheetCsvUrl: 'https://docs.google.com/spreadsheets/d/1F4t7jawS5-zhr97AUWcmPfYkFL4HrDeHIe9wBHyaM5Y/export?format=csv&gid=0',
-      // Opcional: respaldo manual de tickets confirmados (se combinan con el Sheet si hay alguno)
-      manualSoldTickets: []
-    };
-
-    const STORAGE_KEY = 'sorteo_pro_rodilla_selected_v1';
-
-    const state = {
-      ticketPrice: RAFFLE_CONFIG.ticketPrice,
-      totalTickets: RAFFLE_CONFIG.totalTickets,
-      currentBlock: 1,
-      filter: 'all',
-      searchQuery: '',
-      selectedTickets: new Set(),
-      soldTickets: new Set()
-    };
-
-    /**
-     * Calcula el precio total aplicando la promo 3 x S/ 50 automáticamente.
-     */
-    function calculatePricing(count) {
-      const unitPrice = RAFFLE_CONFIG.ticketPrice;
-      const bundleQty = RAFFLE_CONFIG.promoBundleQty;
-      const bundlePrice = RAFFLE_CONFIG.promoBundlePrice;
-
-      const bundles = Math.floor(count / bundleQty);
-      const remainder = count % bundleQty;
-      const total = bundles * bundlePrice + remainder * unitPrice;
-      const regularTotal = count * unitPrice;
-      const savings = Math.max(0, regularTotal - total);
-      const missingForNextBundle = remainder === bundleQty - 1 ? 1 : 0;
-
-      return { count, bundles, remainder, total, regularTotal, savings, missingForNextBundle };
-    }
-
-    function formatPhoneDisplay(phone) {
-      const digits = String(phone).replace(/\D/g, '');
-      if (digits.length === 9) {
-        return `${digits.slice(0, 3)} ${digits.slice(3, 6)} ${digits.slice(6)}`;
-      }
-      return phone;
-    }
-
-    /**
-     * Convierte un enlace de Google Sheets (normal o publicado) a URL CSV descargable.
-     */
-    function resolveGoogleSheetCsvUrl(rawUrl) {
-      const url = (rawUrl || '').trim();
-      if (!url) return '';
-      if (url.includes('output=csv') || url.includes('tqx=out:csv') || url.includes('format=csv')) {
-        return url;
-      }
-      const idMatch = url.match(/\/spreadsheets\/d\/([a-zA-Z0-9-_]+)/);
-      if (idMatch) {
-        const gidMatch = url.match(/[#&?]gid=(\d+)/);
-        const gidParam = gidMatch ? `&gid=${gidMatch[1]}` : '';
-        return `https://docs.google.com/spreadsheets/d/${idMatch[1]}/export?format=csv${gidParam}`;
-      }
-      return url;
-    }
-
-    /**
-     * Parser CSV ligero que respeta celdas entre comillas.
-     */
-    function parseCsvRows(csvText) {
-      const rows = [];
-      let row = [];
-      let cell = '';
-      let inQuotes = false;
-
-      for (let i = 0; i < csvText.length; i++) {
-        const ch = csvText[i];
-        const next = csvText[i + 1];
-
-        if (inQuotes) {
-          if (ch === '"' && next === '"') {
-            cell += '"';
-            i++;
-          } else if (ch === '"') {
-            inQuotes = false;
-          } else {
-            cell += ch;
-          }
-        } else {
-          if (ch === '"') {
-            inQuotes = true;
-          } else if (ch === ',') {
-            row.push(cell.trim());
-            cell = '';
-          } else if (ch === '\r' && next === '\n') {
-            row.push(cell.trim());
-            rows.push(row);
-            row = [];
-            cell = '';
-            i++;
-          } else if (ch === '\n' || ch === '\r') {
-            row.push(cell.trim());
-            rows.push(row);
-            row = [];
-            cell = '';
-          } else {
-            cell += ch;
-          }
-        }
-      }
-      if (cell.length > 0 || row.length > 0) {
-        row.push(cell.trim());
-        rows.push(row);
-      }
-      return rows;
-    }
-
-    /**
-     * Interpreta las filas del Google Sheet:
-     * Columna A: Ticket(s) (ej. "14", "#014", o "14, 15, 16")
-     * Columna B: Estado ("Vendido" o "Pendiente" bloquean el número en la web)
-     * Columna C: Participante (opcional, solo referencia del organizador)
-     * Columna D: Monto (opcional, solo referencia del organizador)
-     */
-    function parseSoldFromSheet(csvText) {
-      const rows = parseCsvRows(csvText);
-      const sold = new Set();
-      let raisedSum = 0;
-      let hasExplicitAmounts = false;
-
-      const ignoredStates = new Set(['disponible', 'libre', 'cancelado', 'anulado', 'rechazado']);
-
-      rows.forEach((cols, idx) => {
-        if (!cols.length) return;
-        const ticketCol = (cols[0] || '').trim();
-        const statusCol = (cols[1] || '').trim().toLowerCase();
-        const amountCol = (cols[3] || '').trim();
-
-        // Saltar fila de encabezado si la primera celda no contiene números
-        if (idx === 0 && !/\d/.test(ticketCol)) return;
-        if (statusCol && ignoredStates.has(statusCol)) return;
-
-        const matches = ticketCol.match(/\d+/g);
-        if (!matches) return;
-
-        let addedAny = false;
-        matches.forEach((m) => {
-          const num = parseInt(m, 10);
-          if (num >= 1 && num <= state.totalTickets) {
-            sold.add(num);
-            addedAny = true;
-          }
-        });
-
-        if (addedAny && amountCol) {
-          const numericAmount = parseFloat(amountCol.replace(/[^0-9.]/g, ''));
-          if (!Number.isNaN(numericAmount) && numericAmount > 0) {
-            raisedSum += numericAmount;
-            hasExplicitAmounts = true;
-          }
-        }
-      });
-
-      return { sold, raisedOverride: hasExplicitAmounts ? raisedSum : null };
-    }
-
-    function loadManualSoldTickets() {
-      return new Set(
-        RAFFLE_CONFIG.manualSoldTickets.filter((n) => Number.isInteger(n) && n >= 1 && n <= state.totalTickets)
-      );
-    }
-
-    async function syncFromGoogleSheet(manualTrigger = false) {
-      const csvUrl = resolveGoogleSheetCsvUrl(RAFFLE_CONFIG.googleSheetCsvUrl);
-      if (!csvUrl) return;
-
-      const refreshBtn = document.getElementById('refreshSheetBtn');
-      const refreshIcon = document.getElementById('refreshSheetIcon');
-
-      refreshBtn.classList.remove('hidden');
-      if (refreshIcon) refreshIcon.classList.add('animate-spin');
-
-      try {
-        const separator = csvUrl.includes('?') ? '&' : '?';
-        const res = await fetch(`${csvUrl}${separator}_t=${Date.now()}`, { cache: 'no-store' });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-
-        const csvText = await res.text();
-        const { sold } = parseSoldFromSheet(csvText);
-
-        // Combinar vendidos del Sheet con respaldo manual
-        const combined = loadManualSoldTickets();
-        sold.forEach((n) => combined.add(n));
-
-        state.soldTickets = combined;
-
-        // Quitar de la selección actual cualquier ticket que acaba de venderse
-        let removedAny = false;
-        state.selectedTickets.forEach((n) => {
-          if (state.soldTickets.has(n)) {
-            state.selectedTickets.delete(n);
-            removedAny = true;
-          }
-        });
-        if (removedAny) saveSelection();
-
-        renderBlockTabs();
-        renderTicketGrid();
-        updateCartUI();
-
-        if (manualTrigger) {
-          showToast(removedAny
-            ? 'Disponibilidad actualizada (se liberó un número recién vendido)'
-            : 'Disponibilidad actualizada en tiempo real');
-        }
-      } catch (err) {
-        console.error('Error sincronizando Google Sheet:', err);
-        if (manualTrigger) {
-          showToast('No se pudo actualizar ahora. Intenta nuevamente.');
-        }
-      } finally {
-        if (refreshIcon) refreshIcon.classList.remove('animate-spin');
-      }
-    }
-
-    function saveSelection() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(state.selectedTickets)));
-      } catch (_) {
-        // Ignorar si localStorage no está disponible
-      }
-    }
-
-    function restoreSelection() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return;
-        const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed)) {
-          parsed.forEach((n) => {
-            if (Number.isInteger(n) && n >= 1 && n <= state.totalTickets && !state.soldTickets.has(n)) {
-              state.selectedTickets.add(n);
-            }
-          });
-        }
-      } catch (_) {
-        // Ignorar errores de parseo
-      }
-    }
-
-    function formatTicket(num) {
-      return '#' + String(num).padStart(3, '0');
-    }
-
-    // =========================================================================
-    // CONTADOR REGRESIVO EN TIEMPO REAL
-    // =========================================================================
-    function updateCountdown() {
-      try {
-        const now = Date.now();
-        const target = new Date(RAFFLE_CONFIG.targetDateISO).getTime();
-        const diff = target - now;
-
-        const daysEl = document.getElementById('cdDays');
-        const hoursEl = document.getElementById('cdHours');
-        const minutesEl = document.getElementById('cdMinutes');
-        const secondsEl = document.getElementById('cdSeconds');
-        const statusEl = document.getElementById('countdownStatusLabel');
-
-        if (diff <= 0) {
-          daysEl.textContent = '00';
-          hoursEl.textContent = '00';
-          minutesEl.textContent = '00';
-          secondsEl.textContent = '00';
-          statusEl.textContent = '¡Llegó el momento del gran sorteo en vivo!';
-          return;
-        }
-
-        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-
-        daysEl.textContent = String(days).padStart(2, '0');
-        hoursEl.textContent = String(hours).padStart(2, '0');
-        minutesEl.textContent = String(minutes).padStart(2, '0');
-        secondsEl.textContent = String(seconds).padStart(2, '0');
-      } catch (err) {
-        console.error('Error actualizando contador:', err);
-      }
-    }
-
-    // =========================================================================
-    // TABLERO INTERACTIVO DE TICKETS (PAGINACIÓN, FILTROS, AZAR Y BÚSQUEDA)
-    // =========================================================================
-    function countSelectedInRange(start, end) {
-      let count = 0;
-      state.selectedTickets.forEach((n) => {
-        if (n >= start && n <= end) count++;
-      });
-      return count;
-    }
-
-    function renderBlockTabs(scrollActiveIntoBar = false) {
-      const container = document.getElementById('blockTabs');
-      const prevScrollLeft = container.scrollLeft;
-      container.innerHTML = '';
-      const totalBlocks = Math.ceil(state.totalTickets / 100);
-      let activeBtn = null;
-
-      for (let i = 0; i < totalBlocks; i++) {
-        const start = i * 100 + 1;
-        const end = Math.min((i + 1) * 100, state.totalTickets);
-        const label = `${String(start).padStart(3, '0')}–${String(end).padStart(3, '0')}`;
-        const isActive = i === state.currentBlock && !state.searchQuery;
-        const selectedInBlock = countSelectedInRange(start, end);
-
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.setAttribute('role', 'tab');
-        btn.setAttribute('aria-selected', String(isActive));
-        btn.onclick = () => {
-          state.searchQuery = '';
-          document.getElementById('ticketSearch').value = '';
-          document.getElementById('clearSearchBtn').classList.add('hidden');
-          document.getElementById('searchStatusBanner').classList.add('hidden');
-          state.currentBlock = i;
-          renderBlockTabs(true);
-          renderTicketGrid();
-        };
-        btn.className = isActive
-          ? 'inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-heading font-bold bg-turquoise text-white shadow-xs shrink-0 transition-all'
-          : 'inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-heading font-bold bg-white text-slate-600 border border-slate-200 hover:border-turquoise hover:text-navy shrink-0 transition-all';
-
-        const textSpan = document.createElement('span');
-        textSpan.textContent = label;
-        btn.appendChild(textSpan);
-
-        if (selectedInBlock > 0) {
-          const badge = document.createElement('span');
-          badge.className = isActive
-            ? 'px-1.5 py-0.5 text-[10px] rounded-full bg-white text-turquoise font-extrabold leading-none'
-            : 'px-1.5 py-0.5 text-[10px] rounded-full bg-turquoise text-white font-extrabold leading-none';
-          badge.textContent = String(selectedInBlock);
-          btn.appendChild(badge);
-        }
-
-        container.appendChild(btn);
-        if (isActive) activeBtn = btn;
-      }
-
-      // Mantener la posición horizontal sin mover jamás el scroll vertical de la página
-      container.scrollLeft = prevScrollLeft;
-      if (scrollActiveIntoBar && activeBtn) {
-        const targetLeft = activeBtn.offsetLeft - (container.clientWidth - activeBtn.offsetWidth) / 2;
-        container.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
-      }
-
-      requestAnimationFrame(updateBlockScrollButtons);
-    }
-
-    function scrollBlockTabs(direction) {
-      const container = document.getElementById('blockTabs');
-      if (!container) return;
-      const step = Math.max(180, Math.round(container.clientWidth * 0.65));
-      container.scrollBy({ left: direction * step, behavior: 'smooth' });
-    }
-
-    function updateBlockScrollButtons() {
-      const container = document.getElementById('blockTabs');
-      const leftBtn = document.getElementById('blockScrollLeftBtn');
-      const rightBtn = document.getElementById('blockScrollRightBtn');
-      if (!container || !leftBtn || !rightBtn) return;
-
-      const maxScroll = Math.max(0, container.scrollWidth - container.clientWidth);
-      leftBtn.disabled = container.scrollLeft <= 2;
-      rightBtn.disabled = container.scrollLeft >= maxScroll - 2;
-    }
-
-    function setFilter(filterType) {
-      state.filter = filterType;
-      document.querySelectorAll('.filter-btn').forEach((btn) => {
-        const active = btn.getAttribute('data-filter') === filterType;
-        btn.className = active
-          ? 'filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-navy text-white shadow-xs transition-all'
-          : 'filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-navy transition-all';
-      });
-      renderTicketGrid();
-    }
-
-    function pickRandomTickets(qty) {
-      const remainingSlots = RAFFLE_CONFIG.maxTicketsPerOrder - state.selectedTickets.size;
-      if (remainingSlots <= 0) {
-        showToast(`Máximo ${RAFFLE_CONFIG.maxTicketsPerOrder} tickets por pedido`);
-        return;
-      }
-
-      const available = [];
-      for (let n = 1; n <= state.totalTickets; n++) {
-        if (!state.soldTickets.has(n) && !state.selectedTickets.has(n)) {
-          available.push(n);
-        }
-      }
-
-      if (available.length === 0) {
-        showToast('No quedan más números disponibles para seleccionar');
-        return;
-      }
-
-      const toPick = Math.min(qty, remainingSlots, available.length);
-      const picked = [];
-      for (let i = 0; i < toPick; i++) {
-        const idx = Math.floor(Math.random() * available.length);
-        const chosen = available.splice(idx, 1)[0];
-        state.selectedTickets.add(chosen);
-        picked.push(chosen);
-      }
-
-      // Ir al bloque del primer ticket elegido si no hay búsqueda activa
-      if (!state.searchQuery && picked.length > 0) {
-        state.currentBlock = Math.floor((picked[0] - 1) / 100);
-      }
-
-      saveSelection();
-      renderBlockTabs(true);
-      renderTicketGrid();
-      updateCartUI();
-
-      const formatted = picked.sort((a, b) => a - b).map(formatTicket).join(', ');
-      showToast(`Elegido al azar: ${formatted}`);
-    }
-
-    function handleSearch(rawVal) {
-      const cleaned = rawVal.replace(/\D/g, '');
-      state.searchQuery = cleaned;
-
-      const clearBtn = document.getElementById('clearSearchBtn');
-      const banner = document.getElementById('searchStatusBanner');
-      const bannerText = document.getElementById('searchStatusText');
-
-      if (!cleaned) {
-        clearBtn.classList.add('hidden');
-        banner.classList.add('hidden');
-        renderBlockTabs();
-        renderTicketGrid();
-        return;
-      }
-
-      clearBtn.classList.remove('hidden');
-      const num = parseInt(cleaned, 10);
-
-      bannerText.textContent = '';
-      if (num >= 1 && num <= state.totalTickets) {
-        const isSold = state.soldTickets.has(num);
-        if (isSold) {
-          bannerText.append(
-            'El ticket ',
-            createStrong(formatTicket(num), 'text-navy'),
-            ' ya figura como ',
-            createSpan('Vendido', 'text-slate-500 font-bold'),
-            '.'
-          );
-        } else {
-          bannerText.append(
-            '¡Buenas noticias! El ticket ',
-            createStrong(formatTicket(num), 'text-turquoise'),
-            ' está ',
-            createStrong('Disponible', 'text-navy'),
-            '. Tócalo abajo para seleccionarlo.'
-          );
-        }
-      } else {
-        bannerText.append(
-          'No existe el número ',
-          createStrong(`#${cleaned}`, 'text-navy'),
-          ` (rango válido: #001 a #${state.totalTickets}).`
-        );
-      }
-
-      banner.classList.remove('hidden');
-      renderBlockTabs();
-      renderTicketGrid();
-    }
-
-    function createStrong(text, cls) {
-      const el = document.createElement('strong');
-      el.className = cls;
-      el.textContent = text;
-      return el;
-    }
-
-    function createSpan(text, cls) {
-      const el = document.createElement('span');
-      el.className = cls;
-      el.textContent = text;
-      return el;
-    }
-
-    function clearSearch() {
-      document.getElementById('ticketSearch').value = '';
-      handleSearch('');
-    }
-
-    function renderTicketGrid() {
-      const grid = document.getElementById('ticketGrid');
-      grid.innerHTML = '';
-
-      let numbersToRender = [];
-
-      if (state.searchQuery) {
-        const num = parseInt(state.searchQuery, 10);
-        if (num >= 1 && num <= state.totalTickets) {
-          numbersToRender = [num];
-        }
-      } else {
-        const start = state.currentBlock * 100 + 1;
-        const end = Math.min((state.currentBlock + 1) * 100, state.totalTickets);
-        for (let n = start; n <= end; n++) {
-          const isSold = state.soldTickets.has(n);
-          if (state.filter === 'available' && isSold) continue;
-          if (state.filter === 'sold' && !isSold) continue;
-          numbersToRender.push(n);
-        }
-      }
-
-      if (numbersToRender.length === 0) {
-        const empty = document.createElement('div');
-        empty.className = 'col-span-full py-10 text-center text-sm text-slate-500';
-        empty.textContent = 'No se encontraron tickets con ese criterio en este bloque.';
-        grid.appendChild(empty);
-        return;
-      }
-
-      const fragment = document.createDocumentFragment();
-
-      numbersToRender.forEach((num) => {
-        const isSold = state.soldTickets.has(num);
-        const isSelected = state.selectedTickets.has(num);
-
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.textContent = String(num).padStart(3, '0');
-        btn.setAttribute('aria-pressed', String(isSelected));
-        btn.setAttribute('aria-label', `Ticket ${formatTicket(num)} ${isSold ? 'vendido' : isSelected ? 'seleccionado' : 'disponible'}`);
-
-        if (isSold) {
-          btn.disabled = true;
-          btn.className = 'py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-heading font-bold bg-slate-200/80 text-slate-400 border border-slate-200 line-through cursor-not-allowed';
-        } else if (isSelected) {
-          btn.className = 'py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-heading font-extrabold bg-turquoise text-white border-2 border-navy shadow-sm scale-[1.03] transition-all cursor-pointer';
-          btn.onclick = () => toggleTicket(num);
-        } else {
-          btn.className = 'py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-heading font-bold bg-white text-navy border border-slate-200 hover:border-turquoise hover:bg-turquoise-light/40 transition-all cursor-pointer active:scale-95';
-          btn.onclick = () => toggleTicket(num);
-        }
-
-        fragment.appendChild(btn);
-      });
-
-      grid.appendChild(fragment);
-    }
-
-    function toggleTicket(num) {
-      if (state.soldTickets.has(num)) return;
-
-      if (state.selectedTickets.has(num)) {
-        state.selectedTickets.delete(num);
-      } else {
-        if (state.selectedTickets.size >= RAFFLE_CONFIG.maxTicketsPerOrder) {
-          showToast(`Máximo ${RAFFLE_CONFIG.maxTicketsPerOrder} tickets por pedido (puedes hacer varios pedidos)`);
-          return;
-        }
-        state.selectedTickets.add(num);
-      }
-
-      saveSelection();
-      renderBlockTabs(true);
-      renderTicketGrid();
-      updateCartUI();
-    }
-
-    function clearSelection() {
-      state.selectedTickets.clear();
-      saveSelection();
-      renderBlockTabs(true);
-      renderTicketGrid();
-      updateCartUI();
-    }
-
-    function updateCartUI() {
-      const sorted = Array.from(state.selectedTickets).sort((a, b) => a - b);
-      const count = sorted.length;
-      const pricing = calculatePricing(count);
-      const formattedList = sorted.map(formatTicket).join(', ');
-
-      const inlineText = document.getElementById('inlineSelectedText');
-      const inlineClear = document.getElementById('inlineClearBtn');
-      const inlineReserve = document.getElementById('inlineReserveBtn');
-
-      const floatingBar = document.getElementById('floatingCartBar');
-      const floatingCount = document.getElementById('floatingCountBadge');
-      const floatingSummary = document.getElementById('floatingSummaryText');
-      const floatingList = document.getElementById('floatingNumbersList');
-      const floatingTotal = document.getElementById('floatingTotalAmount');
-
-      if (count === 0) {
-        inlineText.textContent = 'Aún no has seleccionado ningún número (S/ 20 c/u • Promo 3 × S/ 50).';
-        inlineClear.classList.add('hidden');
-        inlineReserve.disabled = true;
-        floatingBar.classList.add('hidden');
-      } else {
-        const label = count === 1 ? '1 ticket seleccionado' : `${count} tickets seleccionados`;
-        inlineText.textContent = '';
-        inlineText.append(
-          createSpan(`${label}: `, 'text-turquoise'),
-          formattedList,
-          ' — ',
-          createSpan(`Total: S/ ${pricing.total.toLocaleString('es-PE')}`, 'font-extrabold')
-        );
-        if (pricing.savings > 0) {
-          inlineText.append(
-            ' ',
-            createSpan(`(¡Promo 3×S/50 aplicada: ahorras S/ ${pricing.savings}!)`, 'text-emerald-700 font-bold text-xs sm:text-sm')
-          );
-        } else if (pricing.missingForNextBundle === 1) {
-          inlineText.append(
-            ' ',
-            createSpan('(¡Agrega 1 más y llévate 3 por S/ 50!)', 'text-gold-dark font-bold text-xs sm:text-sm')
-          );
-        }
-        inlineClear.classList.remove('hidden');
-        inlineReserve.disabled = false;
-
-        floatingCount.textContent = String(count);
-        floatingSummary.textContent = pricing.savings > 0
-          ? `${label} • Ahorras S/ ${pricing.savings}`
-          : pricing.missingForNextBundle === 1
-            ? `${label} • +1 por solo S/ 10 más`
-            : label;
-        floatingList.textContent = formattedList;
-        floatingTotal.textContent = `S/ ${pricing.total.toLocaleString('es-PE')}`;
-        floatingBar.classList.remove('hidden');
-      }
-    }
-
-    // =========================================================================
-    // MODAL NATIVO DE RESERVA Y MENSAJE DE WHATSAPP
-    // =========================================================================
-    function openBookingModal(isGeneralContact = false) {
-      const sorted = Array.from(state.selectedTickets).sort((a, b) => a - b);
-      const count = sorted.length;
-
-      if (!isGeneralContact && count === 0) {
-        showToast('Selecciona al menos un ticket disponible primero');
-        return;
-      }
-
-      const pricing = calculatePricing(count);
-      const countLabel = count === 0
-        ? 'Consulta general'
-        : pricing.bundles > 0
-          ? `${count} (${pricing.bundles} pack${pricing.bundles > 1 ? 's' : ''} de 3×S/50${pricing.remainder ? ` + ${pricing.remainder}×S/20` : ''})`
-          : `${count} (S/ ${RAFFLE_CONFIG.ticketPrice} c/u)`;
-
-      document.getElementById('modalTicketCount').textContent = countLabel;
-      document.getElementById('modalTicketNumbers').textContent = count > 0
-        ? sorted.map(formatTicket).join(', ')
-        : 'Aún sin números seleccionados (puedes coordinar directo por WhatsApp).';
-
-      const promoBadge = document.getElementById('modalPromoBadge');
-      const regularAmount = document.getElementById('modalRegularAmount');
-      if (pricing.savings > 0) {
-        promoBadge.textContent = `Promo 3 × S/ 50 aplicada (ahorras S/ ${pricing.savings})`;
-        promoBadge.classList.remove('hidden');
-        regularAmount.textContent = `S/ ${pricing.regularTotal.toLocaleString('es-PE')}`;
-        regularAmount.classList.remove('hidden');
-      } else {
-        promoBadge.classList.add('hidden');
-        regularAmount.classList.add('hidden');
-      }
-
-      document.getElementById('modalTotalAmount').textContent = `S/ ${pricing.total.toLocaleString('es-PE')}`;
-
-      updateWhatsAppPreview();
-
-      const modal = document.getElementById('bookingModal');
-      if (typeof modal.showModal === 'function') {
-        if (!modal.open) modal.showModal();
-      } else {
-        modal.setAttribute('open', '');
-      }
-    }
-
-    function closeBookingModal() {
-      const modal = document.getElementById('bookingModal');
-      if (typeof modal.close === 'function' && modal.open) {
-        modal.close();
-      } else {
-        modal.removeAttribute('open');
-      }
-    }
-
-    function buildWhatsAppMessage() {
-      const sorted = Array.from(state.selectedTickets).sort((a, b) => a - b);
-      const count = sorted.length;
-      const pricing = calculatePricing(count);
-      const buyerName = document.getElementById('buyerNameInput').value.trim();
-      const greeting = buyerName ? `Hola, soy ${buyerName}.` : 'Hola.';
-
-      if (count === 0) {
-        return `${greeting} Quisiera información para apoyar y comprar tickets del Gran Sorteo Solidario Pro-Operación de Rodilla.`;
-      }
-
-      const list = sorted.map(formatTicket).join(', ');
-      const promoNote = pricing.savings > 0 ? ` (Promo 3×S/50 aplicada, ahorro S/ ${pricing.savings})` : '';
-      return `${greeting} Quiero reservar ${count} ticket(s) para el Gran Sorteo Solidario Pro-Operación de Rodilla:\n• Números: ${list}\n• Total a Yapear/Plinear: S/ ${pricing.total.toLocaleString('es-PE')}${promoNote}\n\nEnvío mi captura de pago para confirmar mi registro en la lista pública.`;
-    }
-
-    function updateWhatsAppPreview() {
-      const msg = buildWhatsAppMessage();
-      document.getElementById('waMessagePreview').textContent = msg;
-      document.getElementById('waDirectLink').href = `https://wa.me/${RAFFLE_CONFIG.whatsappPhone}?text=${encodeURIComponent(msg)}`;
-    }
-
-    function copyYapeNumber() {
-      copyText(RAFFLE_CONFIG.yapePhone, 'Número de Yape/Plin copiado');
-    }
-
-    function copyWhatsAppMessage() {
-      copyText(buildWhatsAppMessage(), 'Mensaje copiado al portapapeles');
+    const CONTACT_PHONE = '927000936';
+    const FACEBOOK_REPLAY_URL = 'https://www.facebook.com/share/v/19DJcS2gME/';
+    const ORGANIZER_FACEBOOK = 'Adders Mark Molina Huamani';
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toastNotification');
+      const msgEl = document.getElementById('toastMessage');
+      if (!toast || !msgEl) return;
+
+      msgEl.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
     }
 
     async function copyText(text, successMsg) {
@@ -1724,13 +885,10 @@
       }
     }
 
-    // =========================================================================
-    // COMPARTIR SORTEO (WEB SHARE API + FALLBACK)
-    // =========================================================================
-    async function shareRaffle() {
+    async function shareResults() {
       const shareData = {
-        title: 'Gran Sorteo Solidario — Pro-Operación de Rodilla',
-        text: `¡Apoya el Gran Sorteo Solidario Pro-Operación de Rodilla! Tickets a S/ ${RAFFLE_CONFIG.ticketPrice} c/u o ${RAFFLE_CONFIG.promoBundleQty} por S/ ${RAFFLE_CONFIG.promoBundlePrice}. Elige tus números aquí:`,
+        title: 'Resultados y Ganadores — Gran Sorteo Solidario Pro-Operación de Rodilla',
+        text: `¡Gracias a todos por su apoyo! Revisa los 13 ganadores oficiales del Gran Sorteo Solidario Pro-Operación de Rodilla. La repetición del sorteo está en Facebook (${ORGANIZER_FACEBOOK}): ${FACEBOOK_REPLAY_URL}`,
         url: window.location.href
       };
 
@@ -1743,73 +901,46 @@
         }
       }
 
-      copyText(`${shareData.text} ${shareData.url}`, 'Enlace del sorteo copiado para compartir');
+      copyText(`${shareData.text}\nResultados: ${shareData.url}`, 'Enlace de resultados copiado para compartir');
     }
 
-    // =========================================================================
-    // TOAST NOTIFICATION, MENÚ MÓVIL Y CIERRE DE MODAL POR BACKDROP
-    // =========================================================================
-    let toastTimer = null;
-    function showToast(message) {
-      const toast = document.getElementById('toastNotification');
-      document.getElementById('toastMessage').textContent = message;
-      toast.classList.remove('hidden');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        toast.classList.add('hidden');
-      }, 2800);
-    }
-
-    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-
-    mobileMenuBtn.addEventListener('click', () => {
-      const isHidden = mobileMenu.classList.toggle('hidden');
-      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+    document.querySelectorAll('[data-action="share"]').forEach((btn) => {
+      btn.addEventListener('click', shareResults);
     });
 
-    document.querySelectorAll('.mobile-link').forEach((link) => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    document.querySelectorAll('[data-action="copy-phone"]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        copyText(CONTACT_PHONE, 'Número de contacto copiado');
       });
     });
 
-    // Cerrar <dialog> al hacer clic en el backdrop exterior
-    const bookingModalEl = document.getElementById('bookingModal');
-    bookingModalEl.addEventListener('click', (e) => {
-      if (e.target === bookingModalEl) {
-        closeBookingModal();
-      }
-    });
+    // Menú móvil
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
 
-    // Sincronizar estado de botones izq/der de bloques al hacer scroll o redimensionar
-    const blockTabsEl = document.getElementById('blockTabs');
-    blockTabsEl.addEventListener('scroll', updateBlockScrollButtons, { passive: true });
-    window.addEventListener('resize', updateBlockScrollButtons);
+    function closeMobileMenu() {
+      if (!mobileMenu || !mobileMenuBtn) return;
+      mobileMenu.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }
 
-    // =========================================================================
-    // INICIALIZACIÓN AL CARGAR LA PÁGINA
-    // =========================================================================
-    window.addEventListener('DOMContentLoaded', () => {
-      // Aplicar configuración visual
-      document.getElementById('organizerNameDisplay').textContent = RAFFLE_CONFIG.organizerName;
-      document.getElementById('yapeNumberDisplay').textContent = formatPhoneDisplay(RAFFLE_CONFIG.yapePhone);
-      document.getElementById('eventDateBadge').textContent = RAFFLE_CONFIG.eventDateShort;
-      document.getElementById('footerEventDate').textContent = RAFFLE_CONFIG.eventDateFooter;
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
 
-      state.soldTickets = loadManualSoldTickets();
-      restoreSelection();
-      renderBlockTabs();
-      renderTicketGrid();
-      updateCartUI();
+      document.querySelectorAll('.mobile-link').forEach((link) => {
+        link.addEventListener('click', closeMobileMenu);
+      });
 
-      // Sincronizar en tiempo real si hay un Google Sheet configurado
-      syncFromGoogleSheet(false);
-
-      updateCountdown();
-      setInterval(updateCountdown, 1000);
-    });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+          closeMobileMenu();
+          mobileMenuBtn.focus();
+        }
+      });
+    }
   </script>
 </body>
 </html>
