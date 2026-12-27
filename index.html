@@ -174,11 +174,31 @@
     <!-- ===================================================================== -->
     <!-- 2. SECCIÓN HERO CON CONTADOR REGRESIVO Y PROGRESO DE META             -->
     <!-- ===================================================================== -->
-    <section id="inicio" class="relative overflow-hidden bg-gradient-to-b from-ice via-white to-white pt-8 pb-14 sm:pt-12 sm:pb-20">
+    <section id="inicio" class="relative overflow-hidden bg-gradient-to-b from-ice via-white to-white pt-6 pb-14 sm:pt-9 sm:pb-20">
       <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-turquoise/10 blur-3xl"></div>
       <div class="pointer-events-none absolute top-40 -left-24 w-80 h-80 rounded-full bg-navy/5 blur-3xl"></div>
 
       <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+        <!-- Anuncio destacado sobre la transmisión en vivo -->
+        <aside id="liveAnnouncementBanner" aria-label="Aviso sobre la transmisión en vivo" class="max-w-3xl mx-auto mb-6 rounded-2xl bg-gold-light border-2 border-gold/60 px-4 py-3.5 sm:px-5 sm:py-4 shadow-card text-left">
+          <div class="flex items-start sm:items-center gap-3 sm:gap-4">
+            <div class="w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center shrink-0 shadow-xs" aria-hidden="true">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z" />
+              </svg>
+            </div>
+            <div class="min-w-0 flex-1">
+              <span class="inline-flex items-center gap-1.5 bg-navy text-white font-heading font-bold text-[10px] sm:text-[11px] uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold motion-safe:animate-pulse" aria-hidden="true"></span>
+                Aviso importante
+              </span>
+              <p class="text-sm sm:text-base text-navy font-semibold leading-snug">
+                Una vez terminado el conteo regresivo, aparecerá aquí el enlace para la transmisión en vivo del sorteo.
+              </p>
+            </div>
+          </div>
+        </aside>
 
         <!-- Etiqueta superior (Pill Badge) -->
         <div class="mb-4">
@@ -197,7 +217,7 @@
         </p>
 
         <!-- Tarjeta del Contador Regresivo en Vivo -->
-        <div class="mt-8 sm:mt-10 max-w-3xl mx-auto bg-navy rounded-3xl p-5 sm:p-8 text-white shadow-soft border border-navy-light/40">
+        <div class="mt-8 sm:mt-10 max-w-3xl mx-auto bg-navy rounded-3xl p-4 sm:p-8 text-white shadow-soft border border-navy-light/40">
           <div class="flex flex-col sm:flex-row items-center justify-between gap-2 pb-5 mb-5 border-b border-white/15">
             <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold text-turquoise-light uppercase tracking-wider">
               <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
@@ -211,23 +231,33 @@
           </div>
 
           <!-- Bloques de Días / Horas / Minutos / Segundos -->
-          <div id="countdownGrid" class="grid grid-cols-4 gap-2.5 sm:gap-5">
-            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-2 border border-white/10">
+          <div id="countdownGrid" class="grid grid-cols-4 gap-1.5 sm:gap-5">
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-0.5 sm:px-2 border border-white/10">
               <div id="cdDays" class="font-heading font-black text-3xl sm:text-5xl text-white tabular-nums">00</div>
-              <div class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-turquoise-light mt-1">Días</div>
+              <div class="text-[9px] sm:text-xs font-semibold uppercase tracking-tight sm:tracking-wider text-turquoise-light mt-1">Días</div>
             </div>
-            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-2 border border-white/10">
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-0.5 sm:px-2 border border-white/10">
               <div id="cdHours" class="font-heading font-black text-3xl sm:text-5xl text-white tabular-nums">00</div>
-              <div class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-turquoise-light mt-1">Horas</div>
+              <div class="text-[9px] sm:text-xs font-semibold uppercase tracking-tight sm:tracking-wider text-turquoise-light mt-1">Horas</div>
             </div>
-            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-2 border border-white/10">
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-0.5 sm:px-2 border border-white/10">
               <div id="cdMinutes" class="font-heading font-black text-3xl sm:text-5xl text-white tabular-nums">00</div>
-              <div class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-turquoise-light mt-1">Minutos</div>
+              <div class="text-[9px] sm:text-xs font-semibold uppercase tracking-tight sm:tracking-wider text-turquoise-light mt-1">Minutos</div>
             </div>
-            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-2 border border-gold/40">
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl py-3.5 sm:py-5 px-0.5 sm:px-2 border border-gold/40">
               <div id="cdSeconds" class="font-heading font-black text-3xl sm:text-5xl text-gold tabular-nums countdown-tick">00</div>
-              <div class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-gold-light mt-1">Segundos</div>
+              <div class="text-[9px] sm:text-xs font-semibold uppercase tracking-tight sm:tracking-wider text-gold-light mt-1">Segundos</div>
             </div>
+          </div>
+
+          <!-- Aviso de transmisión en vivo junto al contador -->
+          <div id="countdownLiveNotice" class="mt-5 rounded-2xl bg-navy-dark/55 border border-gold/40 px-4 py-3 flex items-center justify-center gap-2.5 text-left sm:text-center">
+            <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z" />
+            </svg>
+            <p class="text-xs sm:text-sm text-slate-100 leading-snug">
+              <strong class="text-gold">Transmisión en vivo:</strong> Al finalizar el conteo regresivo, aquí aparecerá el enlace para conectarte al sorteo.
+            </p>
           </div>
 
           <!-- Botones principales y Badge de Precio + Promo 3x50 -->
