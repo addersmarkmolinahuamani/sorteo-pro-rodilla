@@ -580,19 +580,57 @@
           <ol start="9" role="list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             <!-- 9.no Premio -->
             <li class="flex">
-              <article class="w-full bg-white rounded-2xl p-5 border border-slate-200/90 shadow-card flex flex-col">
-                <span class="self-start inline-flex items-center bg-slate-700 text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full mb-4">
-                  9.no Premio
-                </span>
+              <article class="w-full bg-white rounded-2xl p-5 border-2 border-emerald-500/60 shadow-card flex flex-col">
+                <div class="flex flex-wrap items-center justify-between gap-1 mb-4">
+                  <span class="inline-flex items-center whitespace-nowrap shrink-0 bg-slate-700 text-white font-heading font-bold text-[10px] uppercase px-2 py-0.5 rounded-full">
+                    9.no Premio
+                  </span>
+                  <span class="inline-flex items-center gap-0.5 whitespace-nowrap shrink-0 bg-emerald-50 text-emerald-700 border border-emerald-200 font-heading font-bold text-[10px] px-2 py-0.5 rounded-full">
+                    <svg class="w-3 h-3 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    Entregado
+                  </span>
+                </div>
                 <div class="w-12 h-12 rounded-2xl bg-gold-light text-gold-dark flex items-center justify-center mb-3">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
                   </svg>
                 </div>
                 <h4 class="font-heading font-extrabold text-base text-navy flex-1">Yape de S/ 20</h4>
-                <div class="mt-4 rounded-xl bg-ice border border-turquoise/25 px-3 py-2.5">
-                  <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-turquoise-dark">Ganador(a)</span>
-                  <span class="block font-heading font-extrabold text-sm text-navy mt-0.5">Juber Rime Quero</span>
+                <div class="mt-4 rounded-xl bg-emerald-50/80 border border-emerald-200 p-2.5 space-y-2">
+                  <div>
+                    <span class="block text-[10px] font-heading font-bold uppercase tracking-wider text-emerald-700">Ganador • Entregado</span>
+                    <span class="block font-heading font-extrabold text-sm text-navy mt-0.5">Juber Rime Quero</span>
+                  </div>
+                  <button
+                    type="button"
+                    data-photo-src="images/entregas/juber-rime-yape-20.jpg"
+                    data-photo-width="509"
+                    data-photo-height="1024"
+                    data-photo-alt="Constancia de transferencia Yape por S/ 20 realizada a Juber Rime Quero el 28 de diciembre de 2026"
+                    data-photo-title="9.no Premio — Yape de S/ 20"
+                    data-photo-winner="Juber Rime Quero"
+                    data-photo-note="Constancia de transferencia Yape de S/ 20 (op. 28444313) realizada el 28 de diciembre de 2026 a Juber Rime Quero."
+                    class="group w-full flex items-center gap-2 rounded-lg bg-white hover:bg-emerald-50 border border-emerald-200/90 p-1.5 pr-2 text-left transition-colors"
+                  >
+                    <img
+                      src="images/entregas/juber-rime-yape-20.jpg"
+                      alt="Constancia de Yape de S/ 20 a Juber Rime Quero"
+                      width="509"
+                      height="1024"
+                      loading="lazy"
+                      decoding="async"
+                      class="w-8 h-10 shrink-0 rounded-md object-cover object-top border border-slate-200 group-hover:scale-105 transition-transform duration-200"
+                    />
+                    <span class="min-w-0 flex-1">
+                      <span class="block text-xs font-heading font-bold text-navy group-hover:text-emerald-700 transition-colors leading-tight">Ver Yape</span>
+                      <span class="block text-[10px] text-slate-500 leading-tight">Constancia</span>
+                    </span>
+                    <svg class="w-3.5 h-3.5 shrink-0 text-emerald-600 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6" />
+                    </svg>
+                  </button>
                 </div>
               </article>
             </li>
@@ -709,7 +747,7 @@
             </p>
           </div>
 
-          <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+          <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <!-- Tarjeta 1: 2.do Premio — Josselynd Gutierrez -->
             <article class="bg-white rounded-3xl border-2 border-emerald-500/35 shadow-soft overflow-hidden flex flex-col">
               <div class="bg-gradient-to-b from-slate-100 to-ice border-b border-slate-100 p-3 sm:p-4">
@@ -722,7 +760,7 @@
                   data-photo-title="2.do Premio — Ventilador"
                   data-photo-winner="Josselynd Gutierrez"
                   data-photo-note="Evidencia fotográfica de la entrega del 2.do premio (Ventilador 3 en 1) a su ganadora."
-                  class="group relative flex items-center justify-center w-full h-80 sm:h-[400px] overflow-hidden rounded-2xl"
+                  class="group relative flex items-center justify-center w-full h-80 sm:h-[360px] overflow-hidden rounded-2xl"
                 >
                   <img
                     src="images/entregas/josselynd-gutierrez-ventilador.jpg"
@@ -796,7 +834,7 @@
                   data-photo-title="3.er Premio — Vale de Consumo S/ 200"
                   data-photo-winner="Lucía Fernanda Castro Huaylinos"
                   data-photo-note="Constancia de entrega del 3.er premio (Gift Card por valor de S/ 200.00) enviada a su ganadora."
-                  class="group relative flex items-center justify-center w-full h-80 sm:h-[400px] overflow-hidden rounded-2xl"
+                  class="group relative flex items-center justify-center w-full h-80 sm:h-[360px] overflow-hidden rounded-2xl"
                 >
                   <img
                     src="images/entregas/lucia-fernanda-vale-200.jpg"
@@ -848,6 +886,80 @@
                   data-photo-title="3.er Premio — Vale de Consumo S/ 200"
                   data-photo-winner="Lucía Fernanda Castro Huaylinos"
                   data-photo-note="Constancia de entrega del 3.er premio (Gift Card por valor de S/ 200.00) enviada a su ganadora."
+                  class="mt-5 self-start inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-heading font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-sm transition-all active:scale-95"
+                >
+                  <svg class="w-4 h-4 shrink-0 text-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6" />
+                  </svg>
+                  <span>Ver constancia en tamaño completo</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Tarjeta 3: 9.no Premio — Juber Rime Quero -->
+            <article class="bg-white rounded-3xl border-2 border-emerald-500/35 shadow-soft overflow-hidden flex flex-col">
+              <div class="bg-gradient-to-b from-slate-100 to-ice border-b border-slate-100 p-3 sm:p-4">
+                <button
+                  type="button"
+                  data-photo-src="images/entregas/juber-rime-yape-20.jpg"
+                  data-photo-width="509"
+                  data-photo-height="1024"
+                  data-photo-alt="Constancia de transferencia Yape por S/ 20 realizada a Juber Rime Quero el 28 de diciembre de 2026"
+                  data-photo-title="9.no Premio — Yape de S/ 20"
+                  data-photo-winner="Juber Rime Quero"
+                  data-photo-note="Constancia de transferencia Yape de S/ 20 (op. 28444313) realizada el 28 de diciembre de 2026 a Juber Rime Quero."
+                  class="group relative flex items-center justify-center w-full h-80 sm:h-[360px] overflow-hidden rounded-2xl"
+                >
+                  <img
+                    src="images/entregas/juber-rime-yape-20.jpg"
+                    alt="Constancia de transferencia Yape por S/ 20 realizada a Juber Rime Quero el 28 de diciembre de 2026"
+                    width="509"
+                    height="1024"
+                    loading="lazy"
+                    decoding="async"
+                    class="max-h-full max-w-full w-auto h-auto rounded-xl object-contain shadow-sm group-hover:scale-[1.02] transition-transform duration-300"
+                  />
+                  <span class="pointer-events-none absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-navy/85 text-white backdrop-blur-sm px-3 py-1.5 text-xs font-heading font-bold shadow-md">
+                    <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6" />
+                    </svg>
+                    Ampliar constancia
+                  </span>
+                </button>
+              </div>
+
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="inline-flex items-center gap-1 bg-emerald-50 text-emerald-700 border border-emerald-200 font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
+                    <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    Premio entregado
+                  </span>
+                  <span class="inline-flex items-center bg-slate-700 text-white font-heading font-bold text-xs uppercase px-3 py-1 rounded-full">
+                    9.no Premio
+                  </span>
+                </div>
+
+                <h4 class="font-heading font-extrabold text-xl sm:text-2xl text-navy mt-3">
+                  Juber Rime Quero
+                </h4>
+                <p class="font-heading font-bold text-base text-turquoise-dark mt-1">
+                  Yape de S/ 20
+                </p>
+                <p class="mt-2.5 text-sm text-slate-600 leading-relaxed flex-1">
+                  Se realizó la transferencia del 9.no premio por Yape (S/ 20) el 28 de diciembre de 2026 a su ganador, Juber Rime Quero. Compartimos la constancia como evidencia de entrega.
+                </p>
+
+                <button
+                  type="button"
+                  data-photo-src="images/entregas/juber-rime-yape-20.jpg"
+                  data-photo-width="509"
+                  data-photo-height="1024"
+                  data-photo-alt="Constancia de transferencia Yape por S/ 20 realizada a Juber Rime Quero el 28 de diciembre de 2026"
+                  data-photo-title="9.no Premio — Yape de S/ 20"
+                  data-photo-winner="Juber Rime Quero"
+                  data-photo-note="Constancia de transferencia Yape de S/ 20 (op. 28444313) realizada el 28 de diciembre de 2026 a Juber Rime Quero."
                   class="mt-5 self-start inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-heading font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-sm transition-all active:scale-95"
                 >
                   <svg class="w-4 h-4 shrink-0 text-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
